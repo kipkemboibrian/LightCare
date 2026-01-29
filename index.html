@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>LightCare Foundation | Transforming Lives Through Compassion</title>
+    <meta name="title" content="LightCare Foundation | Transforming Lives Through Compassion">
+    <meta name="description" content="LightCare Foundation is a non-profit organization dedicated to creating positive change through community development, education, healthcare, and sustainable initiatives across East Africa.">
+    <meta name="keywords" content="nonprofit, charity, donate, community development, education, healthcare, sustainability, East Africa, volunteer">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lightcare.org/">
+    <meta property="og:title" content="LightCare Foundation | Transforming Lives Through Compassion">
+    <meta property="og:description" content="Join us in creating lasting impact through community-driven initiatives, education programs, and sustainable development projects.">
+    <meta property="og:image" content="https://lightcare.org/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://lightcare.org/">
+    <meta property="twitter:title" content="LightCare Foundation | Transforming Lives Through Compassion">
+    <meta property="twitter:description" content="Join us in creating lasting impact through community-driven initiatives, education programs, and sustainable development projects.">
+    <meta property="twitter:image" content="https://lightcare.org/twitter-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="https://i.postimg.cc/SNFzPCgC/Whats-App-Image-2026-01-27-at-9-55-59-PM.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#1e40af">
+    <meta name="msapplication-TileColor" content="#1e40af">
+    
+    <!-- PWA -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- Font Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "LightCare Foundation",
+      "url": "https://lightcare.org",
+      "logo": "https://lightcare.org/logo.png",
+      "description": "A non-profit organization dedicated to creating positive change through community development, education, healthcare, and sustainable initiatives.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nairobi",
+        "addressRegion": "Nairobi",
+        "addressCountry": "KE"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+254-700-123-456",
+        "contactType": "Customer Service",
+        "email": "info@lightcare.org",
+        "availableLanguage": ["English", "Swahili"]
+      },
+      "sameAs": [
+        "https://facebook.com/lightcare",
+        "https://twitter.com/lightcare",
+        "https://instagram.com/lightcare",
+        "https://linkedin.com/company/lightcare"
+      ]
+    }
+    </script>
+    
+    <!-- CSS Preload -->
+    <link rel="preload" as="style" href="/src/index.css">
+    
+    <!-- Analytics Placeholder -->
+    <!-- Google Analytics -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+    
+    <style>
+      /* Critical CSS for initial load */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+        min-height: 100vh;
+      }
+      
+      #root {
+        min-height: 100vh;
+      }
+      
+      /* Loading animation */
+      .loading-spinner {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 50px;
+        height: 50px;
+        border: 3px solid rgba(255, 255, 255, 0.3);
+        border-radius: 50%;
+        border-top-color: #ffffff;
+        animation: spin 1s ease-in-out infinite;
+      }
+      
+      @keyframes spin {
+        to { transform: translate(-50%, -50%) rotate(360deg); }
+      }
+      
+      /* Accessibility improvements */
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+    </style>
+  </head>
+  <body>
+     <div id="loading" class="loading-container">
+      <img 
+        src="https://i.postimg.cc/SNFzPCgC/Whats-App-Image-2026-01-27-at-9-55-59-PM.jpg" 
+        alt="LightCare Foundation Logo" 
+        class="loading-logo"
+        onerror="this.style.display='none'; document.querySelector('.loading-spinner').style.display='block';"
+      >
+      <div class="loading-spinner"></div>
+      <div class="loading-text">LightCare Foundation</div>
+      <div class="loading-subtext">Loading... Please wait</div>
+      <div class="sr-only">Loading LightCare Foundation website. Please wait while we prepare the experience.</div>
+    </div>
+    
+    <!-- Main app container -->
+    <div id="root"></div>
+    
+    <!-- Scripts -->
+    <script type="module" src="/src/main.jsx"></script>
+    
+    <!-- Loading script -->
+    <script>
+      // Hide loading screen when page is loaded
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          document.getElementById('loading').style.opacity = '0';
+          setTimeout(function() {
+            document.getElementById('loading').style.display = 'none';
+          }, 300);
+        }, 500);
+      });
+      
+      // Fallback in case load event doesn't fire
+      setTimeout(function() {
+        document.getElementById('loading').style.opacity = '0';
+        setTimeout(function() {
+          document.getElementById('loading').style.display = 'none';
+        }, 300);
+      }, 3000);
+      
+      // Service Worker Registration (for PWA)
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then(registration => {
+            console.log('ServiceWorker registration successful');
+          }).catch(err => {
+            console.log('ServiceWorker registration failed: ', err);
+          });
+        });
+      }
+    </script>
+    
+    <!-- Google Analytics placeholder -->
+    <!-- 
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+  </body>
+</html>

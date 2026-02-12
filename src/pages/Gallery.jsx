@@ -59,7 +59,7 @@ const Gallery = () => {
     },
     {
       id: 4,
-      category: 'volunteers',
+      category: 'events',
       src: 'https://i.postimg.cc/0jM0yq6j/bg7.jpg',
       title: 'Beach Cleanup Drive',
       description: 'Volunteers cleaning up coastal areas',
@@ -73,7 +73,7 @@ const Gallery = () => {
     },
     {
       id: 5,
-      category: 'impact',
+      category: 'projects',
       src: 'https://i.postimg.cc/fbY4k69p/bg9.jpg',
       title: 'Education Program Success',
       description: 'Students graduating from our scholarship program',
@@ -108,8 +108,6 @@ const Gallery = () => {
     { id: 'events', name: 'Events', icon: <Calendar className="h-4 w-4" /> },
     { id: 'community', name: 'Community', icon: <Users className="h-4 w-4" /> },
     { id: 'projects', name: 'Projects', icon: <Globe className="h-4 w-4" /> },
-    { id: 'volunteers', name: 'Volunteers', icon: <Heart className="h-4 w-4" /> },
-    { id: 'impact', name: 'Impact Stories', icon: <Award className="h-4 w-4" /> },
   ];
 
   const filteredImages = selectedCategory === 'all' 
@@ -457,7 +455,7 @@ const Gallery = () => {
                       
                       {/* Category Badge */}
                       <div className="absolute bottom-4 left-4">
-                        <span className="px-3 py-1 bg-blue-600 text-white rounded-full text-xs font-medium">
+                        <span className="px-3 py-1 bg-blue-600 text-white rounded-full text-xs font-medium capitalize">
                           {image.category}
                         </span>
                         {image.userUploaded && (

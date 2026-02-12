@@ -474,7 +474,7 @@ const Contact = () => {
                     </div>
                   </div>
                   <p className="text-gray-700 mb-4">
-                    LightCare Community Hub<br />
+                    LightsCare Community Hub<br />
                     Nairobi, Kenya
                   </p>
                   <button 

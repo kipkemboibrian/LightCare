@@ -7,7 +7,7 @@ import Home from './pages/Home';
 import Team from './pages/Team';
 import Events from './pages/Events';
 import Gallery from './pages/Gallery';
-import Blog from './pages/Blog';
+
 import Contact from './pages/Contact';
 import Donate from './pages/Donate';
 
@@ -48,7 +48,7 @@ function App() {
             <Route path="/team" element={<Team />} />
             <Route path="/events" element={<Events />} />
             <Route path="/gallery" element={<Gallery />} />
-            <Route path="/blog" element={<Blog />} />
+            
             <Route path="/contact" element={<Contact />} />
             <Route path="/donate" element={<Donate />} />
             

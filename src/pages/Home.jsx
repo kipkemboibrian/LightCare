@@ -15,10 +15,11 @@ const Home = () => {
   const [quoteIndex, setQuoteIndex] = useState(0);
   const [isVideoHovered, setIsVideoHovered] = useState(false);
   const [stats, setStats] = useState([
-    { number: 25000, current: 0, label: "Lives Touched", icon: <Heart className="h-8 w-8" />, color: "text-red-600" },
-    { number: 500, current: 0, label: "Communities Served", icon: <Users className="h-8 w-8" />, color: "text-green-600" },
-    { number: 8000000, current: 0, label: "Meals Provided", icon: <Gift className="h-8 w-8" />, color: "text-amber-600" },
-    { number: 5200000, current: 0, label: "Education Hours", icon: <BookOpen className="h-8 w-8" />, color: "text-blue-600" }
+    { number: 50, current: 0, label: "Lives Touched", icon: <Heart className="h-8 w-8" />, color: "text-red-600" },
+    { number: 15, current: 0, label: "Communities Served", icon: <Users className="h-8 w-8" />, color: "text-green-600" },
+    { number: 100000, current: 0, label: "Meals Provided", icon: <Gift className="h-8 w-8" />, color: "text-amber-600" },
+    { number: 100000, current: 0, label: "Volunteers", icon: <BookOpen className="h-8 w-8" />, color: "text-blue-600" }
+    
   ]);
 
   const quotes = [
@@ -32,19 +33,19 @@ const Home = () => {
   const testimonials = [
     {
       text: "LightCare Foundation brought light to our community when we needed it most. Their dedication is truly inspiring.",
-      author: "Maria Rodriguez",
+      author: "Joseph Kibet",
       role: "Community Leader",
       image: "https://i.postimg.cc/Y2dC9pzC/testimonial1.jpg"
     },
     {
       text: "The educational programs changed my children's future. Thank you for bringing hope to our family.",
-      author: "James Wilson",
+      author: "Andrew Kiptoo",
       role: "Parent & Beneficiary",
       image: "https://i.postimg.cc/TYjWvVXQ/testimonial2.jpg"
     },
     {
       text: "As a volunteer, I've witnessed firsthand the incredible impact LightCare makes every single day.",
-      author: "Sarah Chen",
+      author: "Ann Barsulai",
       role: "Volunteer",
       image: "https://i.postimg.cc/4yV7bjPN/testimonial3.jpg"
     }
@@ -149,7 +150,7 @@ const Home = () => {
             <div className="flex justify-center mb-6 relative">
               <div className="absolute -inset-4 bg-gradient-to-r from-blue-500 to-amber-500 rounded-full blur opacity-20 animate-pulse"></div>
               <img 
-                src="https://i.postimg.cc/Dzwj3Hc1/Whats-App-Image-2026-01-27-at-9-55-59-PM.jpg" 
+                src="https://i.postimg.cc/SNFzPCgC/Whats-App-Image-2026-01-27-at-9-55-59-PM.jpg" 
                 alt="LightCare Foundation Logo" 
                 className="h-28 w-auto relative z-10 drop-shadow-2xl"
               />
@@ -163,7 +164,7 @@ const Home = () => {
             
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-black mb-6 leading-tight tracking-tight">
               <span className="text-white drop-shadow-2xl relative">
-                LightCare
+                LightsCare
                 <div className="absolute -inset-2 bg-gradient-to-r from-blue-500 to-amber-400 blur-2xl opacity-30 -z-10"></div>
               </span>
               <span className="block text-2xl md:text-3xl lg:text-4xl font-light text-blue-100 mt-4 tracking-widest">
@@ -345,11 +346,11 @@ const Home = () => {
                       <div className="text-blue-200 text-sm">Countries</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-3xl font-bold text-white">500+</div>
+                      <div className="text-3xl font-bold text-white">20+</div>
                       <div className="text-blue-200 text-sm">Projects</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-3xl font-bold text-white">15K+</div>
+                      <div className="text-3xl font-bold text-white">100K+</div>
                       <div className="text-blue-200 text-sm">Volunteers</div>
                     </div>
                   </div>

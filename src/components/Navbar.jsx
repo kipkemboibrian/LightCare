@@ -56,11 +56,11 @@ const Navbar = () => {
 
   // Programs sub-items
   const programsItems = [
-    { name: 'Youth Empowerment', path: '/programs/youth', icon: <Sparkles className="h-4 w-4" />, color: 'text-amber-600', bg: 'bg-amber-50' },
+    { name: 'Our programs', path: '/programs/youth', icon: <Sparkles className="h-4 w-4" />, color: 'text-amber-600', bg: 'bg-amber-50' },
     { name: 'Education Support', path: '/programs/education', icon: <BookOpen className="h-4 w-4" />, color: 'text-blue-600', bg: 'bg-blue-50' },
-    { name: 'Healthcare Initiative', path: '/programs/healthcare', icon: <Heart className="h-4 w-4" />, color: 'text-red-600', bg: 'bg-red-50' },
+    
     { name: 'Community Development', path: '/programs/community', icon: <Users className="h-4 w-4" />, color: 'text-green-600', bg: 'bg-green-50' },
-    { name: 'Tech & Innovation', path: '/programs/tech', icon: <Cpu className="h-4 w-4" />, color: 'text-purple-600', bg: 'bg-purple-50' },
+    
   ];
 
   // Quick links (all secondary links moved here)
@@ -122,7 +122,7 @@ const Navbar = () => {
                   </div>
                 </div>
                 <div className="text-xs font-bold text-blue-700 tracking-wider md:tracking-widest mt-0.5 leading-none">
-                  ILLUMINATING LIVES WORLDWIDE
+                  Restoring hope where it is needed most
                 </div>
               </div>
             </Link>

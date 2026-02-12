@@ -106,7 +106,7 @@ const Donate = () => {
           phoneNumber: phone,
           amount: amount,
           accountReference: 'LIGHTCARE',
-          transactionDesc: 'Donation to LightCare Foundation'
+          transactionDesc: 'Donation to LightsCare Foundation'
         })
       });
 

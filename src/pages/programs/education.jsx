@@ -5,28 +5,18 @@ const EducationProgram = () => {
   const focusAreas = [
     {
       title: 'Primary Education',
-      description: 'Building schools, training teachers, and providing learning materials for primary education.',
+      description: 'Providing learning materials for primary education.',
       icon: <BookOpen className="h-8 w-8" />,
       stats: '500+ schools built'
     },
     {
       title: 'Girls Education',
-      description: 'Scholarships and support programs to ensure girls have equal access to education.',
+      description: 'Providing sanitary towels .',
       icon: <Users className="h-8 w-8" />,
       stats: '25,000+ girls supported'
     },
-    {
-      title: 'Teacher Training',
-      description: 'Professional development programs to improve teaching quality and student outcomes.',
-      icon: <GraduationCap className="h-8 w-8" />,
-      stats: '10,000+ teachers trained'
-    },
-    {
-      title: 'Vocational Training',
-      description: 'Skills development programs for youth and adults to improve employability.',
-      icon: <Award className="h-8 w-8" />,
-      stats: '50,000+ youth trained'
-    }
+   
+  
   ];
 
   return (
@@ -76,7 +66,7 @@ const EducationProgram = () => {
                 </p>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="bg-blue-50 rounded-xl p-4">
-                    <div className="text-xl font-bold text-blue-700 mb-2">50,000+</div>
+                    <div className="text-xl font-bold text-blue-700 mb-2">500+</div>
                     <div className="text-gray-700">Students Reached</div>
                   </div>
                   <div className="bg-blue-50 rounded-xl p-4">

@@ -10,53 +10,47 @@ import {
 
 const About = () => {
   const stats = [
-    { value: '2015', label: 'Founded', icon: Calendar, color: 'text-blue-600', bg: 'bg-blue-50' },
-    { value: '5,000+', label: 'Lives Impacted', icon: Users, color: 'text-green-600', bg: 'bg-green-50' },
+    { value: '2023', label: 'Founded', icon: Calendar, color: 'text-blue-600', bg: 'bg-blue-50' },
+    { value: '1k+', label: 'Lives Impacted', icon: Users, color: 'text-green-600', bg: 'bg-green-50' },
     { value: '15', label: 'Active Programs', icon: Target, color: 'text-purple-600', bg: 'bg-purple-50' },
-    { value: '200+', label: 'Volunteers', icon: TeamIcon, color: 'text-amber-600', bg: 'bg-amber-50' },
+    { value: '30k+', label: 'Volunteers', icon: TeamIcon, color: 'text-amber-600', bg: 'bg-amber-50' },
     { value: '98%', label: 'Success Rate', icon: Trophy, color: 'text-red-600', bg: 'bg-red-50' },
-    { value: '4', label: 'Countries', icon: Globe, color: 'text-indigo-600', bg: 'bg-indigo-50' },
+    { value: '1', label: 'Countries', icon: Globe, color: 'text-indigo-600', bg: 'bg-indigo-50' },
   ];
 
   const values = [
     {
       title: 'Compassion',
-      description: 'We lead with empathy and genuine care for every individual we serve.',
+      description: 'We serve with love, empathy, and respect for every .',
       icon: Heart,
       color: 'text-red-600',
       bg: 'bg-red-50'
     },
     {
       title: 'Integrity',
-      description: 'We maintain transparency and accountability in all our actions.',
+      description: 'We are transparent, honest, and accountable to all our actions.',
       icon: Shield,
       color: 'text-blue-600',
       bg: 'bg-blue-50'
     },
-    {
-      title: 'Innovation',
-      description: 'We embrace creative solutions to address complex challenges.',
-      icon: Zap,
-      color: 'text-amber-600',
-      bg: 'bg-amber-50'
-    },
+   
     {
       title: 'Collaboration',
-      description: 'We believe in the power of partnership and community.',
+      description: 'We work with partners, volunteers and stakeholders to create sustainable impact.',
       icon: Users,
       color: 'text-green-600',
       bg: 'bg-green-50'
     },
     {
-      title: 'Sustainability',
-      description: 'We build programs that create lasting, positive change.',
+      title: 'Community serve',
+      description: 'We beleive lasting change begins within the community.',
       icon: TrendingUp,
       color: 'text-emerald-600',
       bg: 'bg-emerald-50'
     },
     {
-      title: 'Excellence',
-      description: 'We strive for the highest standards in everything we do.',
+      title: 'Dignity',
+      description: 'Every person deserves respect, care, and equal opportunity.',
       icon: Star,
       color: 'text-purple-600',
       bg: 'bg-purple-50'
@@ -64,12 +58,12 @@ const About = () => {
   ];
 
   const timeline = [
-    { year: '2015', event: 'LightCare Foundation founded in Nairobi', description: 'Started with a single education program' },
-    { year: '2017', event: 'Expanded to healthcare initiatives', description: 'Launched mobile clinic program' },
-    { year: '2019', event: 'Regional expansion', description: 'Started operations in Uganda and Tanzania' },
-    { year: '2021', event: 'Digital transformation', description: 'Implemented online donation and volunteer systems' },
-    { year: '2023', event: 'Award recognition', description: 'Received "Best Community NGO" award' },
-    { year: '2024', event: 'Current operations', description: '15 active programs across 4 countries' },
+    { year: '2023', event: 'LightsCare Foundation founded in Eldoret', description: 'Started with a single education program' },
+    { year: '2023', event: 'Expanded to healthcare initiatives', description: 'Launched mobile clinic program' },
+    { year: '2024', event: 'Regional expansion', description: 'Started operations in Uganda and Tanzania' },
+    { year: '2024', event: 'Digital transformation', description: 'Implemented online donation and volunteer systems' },
+    
+    { year: '2025', event: 'Current operations', description: '15 active programs across 4 countries' },
   ];
 
   return (
@@ -134,7 +128,7 @@ const About = () => {
                 <h2 className="text-3xl font-bold text-gray-900">Our Mission</h2>
               </div>
               <p className="text-lg text-gray-700 mb-6">
-                To empower underserved communities through sustainable development, education, healthcare, and economic opportunities, creating lasting positive change and enabling people to reach their full potential.
+              To uplift and transform the lives of vulnerable children, girls and underserved communities by providing support, empowerment programs, and opportunities that promote dignity, education, health and hope
               </p>
               <div className="space-y-4">
                 <div className="flex items-start">
@@ -158,7 +152,7 @@ const About = () => {
                 <h2 className="text-3xl font-bold text-gray-900">Our Vision</h2>
               </div>
               <p className="text-lg text-gray-700 mb-6">
-                A world where every individual has equal opportunities to thrive, communities are self-sustaining, and positive change is created through compassion, innovation, and collaboration.
+               A compassionate society where every child and young person regardless of background, has equal access to care, education, and the chance to reach their full potential.
               </p>
               <div className="space-y-4">
                 <div className="flex items-start">

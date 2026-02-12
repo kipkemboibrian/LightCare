@@ -77,11 +77,11 @@ const CommunityProgram = () => {
                 </p>
                 <div className="grid grid-cols-2 gap-6 mt-8">
                   <div className="bg-green-50 rounded-xl p-6">
-                    <div className="text-2xl font-bold text-green-700 mb-2">500+</div>
+                    <div className="text-2xl font-bold text-green-700 mb-2">15+</div>
                     <div className="text-gray-700 font-medium">Communities Transformed</div>
                   </div>
                   <div className="bg-green-50 rounded-xl p-6">
-                    <div className="text-2xl font-bold text-green-700 mb-2">1M+</div>
+                    <div className="text-2xl font-bold text-green-700 mb-2">50+</div>
                     <div className="text-gray-700 font-medium">Lives Impacted</div>
                   </div>
                 </div>

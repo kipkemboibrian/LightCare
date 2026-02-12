@@ -6,274 +6,272 @@ import {
   ArrowRight, Bookmark, Share2, Search, Filter,
   Download, Printer, Copy, ExternalLink, Award as Trophy,
   ChevronDown, ChevronUp, Bell, CheckCircle, XCircle,
-  Play, Camera, Video, Mic, Music, Coffee, Gift
+  Play, Camera, Video, Mic, Music, Coffee, Gift, Crown,
+  Users as Team, Target, Briefcase, TrendingUp
 } from 'lucide-react';
 
 const Events = () => {
   const [searchQuery, setSearchQuery] = useState('');
-  const [activeTab, setActiveTab] = useState('all'); // 'all', 'upcoming', 'past'
+  const [activeTab, setActiveTab] = useState('all');
   const [showFilters, setShowFilters] = useState(false);
   const [filters, setFilters] = useState({
     category: 'all',
     type: 'all',
     dateRange: 'all'
   });
-  const [registeredEvents, setRegisteredEvents] = useState([1, 3]);
+  const [registeredEvents, setRegisteredEvents] = useState([101, 102]);
 
-  // ==================== ADMIN SECTION: MANUAL EVENT DATA ENTRY ====================
-  // ==================== ADMINS: EDIT BELOW ARRAYS TO ADD/UPDATE EVENTS ====================
+  // ==================== ADMIN SECTION: LEADERSHIP EVENTS ====================
+  // ==================== 8 TOTAL EVENTS - 4 UPCOMING, 4 PAST ====================
 
-  // PAST EVENTS ARRAY (Admins: Add new past events here)
+  // PAST EVENTS ARRAY (6 events total)
   const pastEvents = [
     {
-      id: 3,
-      title: 'Community Clean-Up Drive',
-      date: 'October 5, 2024',
-      time: '8:00 AM - 12:00 PM',
-      endDate: 'October 5, 2024',
-      location: 'Central Park & Surrounding Areas',
+      id: 1,
+      title: 'Children\'s Home Visitation',
+      date: 'June 10, 2024',
+      time: '9:00 AM - 2:00 PM',
+      endDate: 'June 10, 2024',
+      location: 'Sunrise Children\'s Home',
       virtualLink: null,
-      description: 'Join hands with community members for a city-wide clean-up drive. Make our city cleaner and greener!',
+      description: 'Leadership team visited Sunrise Children\'s Home for a day of connection, storytelling, and gift distribution. Board members spent quality time with children, sharing experiences and inspiring young minds.',
       category: 'community',
       type: 'in-person',
       status: 'past',
-      image: 'https://i.postimg.cc/SKqLgjys/spring.png',
-      tickets: {
-        regular: 0,
-        vip: 0,
-        remaining: 0
-      },
-      speakers: ['Community Leaders'],
-      attendees: 150,
+      image: 'https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=800',
+      speakers: ['Leadership Team', 'Board Members'],
+      attendees: 28,
       registrationLink: null,
-      tags: ['Environment', 'Community', 'Volunteer'],
+      tags: ['Children', 'Community Outreach', 'Leadership'],
       impact: {
-        bagsCollected: 350,
-        participants: 150,
-        areaCleaned: '5 acres',
+        childrenReached: 85,
+        volunteers: 28,
+        giftsDistributed: 120,
         highlights: [
-          'Cleaned Central Park and surrounding neighborhoods',
-          'Proper waste segregation and recycling',
-          'Community awareness session on waste management'
+          'Interactive storytelling session with 85 children',
+          'Distribution of school supplies and gifts',
+          'Career guidance talk by leadership team'
         ]
       }
     },
     {
-      id: 7,
-      title: 'Annual Health & Wellness Fair 2023',
-      date: 'September 15, 2023',
-      time: '9:00 AM - 4:00 PM',
-      endDate: 'September 15, 2023',
-      location: 'Community Health Center',
+      id: 2,
+      title: 'Annual General Meeting 2024',
+      date: 'December 5, 2024',
+      time: '10:00 AM - 4:00 PM',
+      endDate: 'December 5, 2024',
+      location: 'Grand Convention Center',
+      virtualLink: 'https://zoom.us/agm-2024',
+      description: 'Annual General Meeting bringing together leadership, stakeholders, and partners to review 2024 achievements and chart the roadmap for 2025.',
+      category: 'community',
+      type: 'hybrid',
+      status: 'past',
+      image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?w=800',
+      speakers: ['Board of Directors', 'Executive Leadership'],
+      attendees: 156,
+      registrationLink: null,
+      tags: ['Leadership', 'Strategy', 'Annual Review'],
+      impact: {
+        attendees: 156,
+        resolutionsPassed: 8,
+        strategicGoals: 12,
+        highlights: [
+          'Presented annual impact report with 45% growth',
+          'Elected 3 new board members',
+          'Approved 2025 strategic initiatives'
+        ]
+      }
+    },
+    {
+      id: 3,
+      title: 'Environment Conservation Workshop',
+      date: 'June 25, 2024',
+      time: '8:00 AM - 1:00 PM',
+      endDate: 'June 25, 2024',
+      location: 'Green Valley Park',
       virtualLink: null,
-      description: 'Free health checkups, wellness workshops, and nutrition counseling for the community.',
-      category: 'health',
+      description: 'Leadership-led environmental conservation workshop focusing on sustainable practices and community action.',
+      category: 'environment',
       type: 'in-person',
       status: 'past',
-      image: 'https://i.postimg.cc/SKqLgjys/spring.png',
-      tickets: {
-        regular: 0,
-        vip: 0,
-        remaining: 0
-      },
-      speakers: ['Dr. Sarah Miller', 'Nutrition Experts'],
-      attendees: 300,
+      image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800',
+      speakers: ['Environmental Committee', 'Sustainability Experts'],
+      attendees: 45,
       registrationLink: null,
-      tags: ['Health', 'Wellness', 'Community'],
+      tags: ['Environment', 'Sustainability', 'Workshop'],
       impact: {
-        freeCheckups: 275,
-        workshopsConducted: 8,
-        participants: 300,
+        treesPlanted: 150,
+        participants: 45,
+        areaRestored: '3 acres',
         highlights: [
-          'Free blood pressure and sugar testing',
-          'Nutrition and diet counseling sessions',
-          'Mental health awareness workshop'
+          'Planted 150 native trees',
+          'Riverbank cleanup initiative',
+          'Sustainability pledge signed by 45 leaders'
         ]
       }
     },
-    // Add more past events below this line
-    // Template for adding new past event:
-    /*
     {
-      id: [NEXT_ID],
-      title: 'Event Title',
-      date: 'Month Day, Year',
-      time: 'Start Time - End Time',
-      endDate: 'Month Day, Year',
-      location: 'Event Location',
+      id: 4,
+      title: 'Team Retreat 2024',
+      date: 'August 15-17, 2024',
+      time: '9:00 AM - 6:00 PM Daily',
+      endDate: 'August 17, 2024',
+      location: 'Mountain View Resort',
       virtualLink: null,
-      description: 'Event description here',
-      category: 'category', // community, health, education, environment
-      type: 'in-person', // in-person, virtual, hybrid
+      description: 'Annual leadership retreat focused on team bonding, strategic planning, and professional development.',
+      category: 'community',
+      type: 'in-person',
       status: 'past',
-      image: 'image_url',
-      tickets: { regular: 0, vip: 0, remaining: 0 },
-      speakers: ['Speaker 1', 'Speaker 2'],
-      attendees: 100,
+      image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800',
+      speakers: ['Leadership Coaches', 'Executive Team'],
+      attendees: 32,
       registrationLink: null,
-      tags: ['Tag1', 'Tag2'],
+      tags: ['Team Building', 'Leadership', 'Retreat'],
       impact: {
-        metric1: value,
-        metric2: value,
-        highlights: ['Highlight 1', 'Highlight 2']
+        participants: 32,
+        workshopsConducted: 6,
+        actionItems: 25,
+        highlights: [
+          'Strengthened cross-departmental collaboration',
+          'Developed 2025 innovation roadmap',
+          'Team building activities with 100% participation'
+        ]
       }
-    },
-    */
+    }
   ];
 
-  // UPCOMING EVENTS ARRAY (Admins: Add new upcoming events here)
+  // UPCOMING EVENTS ARRAY (4 events total - April, May, June, Dec)
   const upcomingEvents = [
     {
       id: 101,
-      title: 'Spring Festival 2024',
-      date: 'April 20, 2024',
-      time: '10:00 AM - 6:00 PM',
-      endDate: 'April 20, 2024',
-      location: 'City Park Main Grounds',
+      title: 'Elderly Visitation Program',
+      date: 'April 15, 2025',
+      time: '10:00 AM - 3:00 PM',
+      endDate: 'April 15, 2025',
+      location: 'Golden Years Senior Center',
       virtualLink: null,
-      description: 'Celebrate spring with cultural performances, food stalls, games, and community activities for all ages.',
+      description: 'Leadership team visits Golden Years Senior Center for a day of companionship, storytelling, and intergenerational connection. Join us in bringing joy and warmth to our elderly community members.',
       category: 'community',
       type: 'in-person',
       status: 'upcoming',
-      image: 'https://i.postimg.cc/SKqLgjys/spring.png',
+      image: 'https://images.unsplash.com/photo-1576765975321-ef95ef12c475?w=800',
       tickets: {
-        regular: 500,
-        vip: 100,
-        remaining: 420
+        regular: 25,
+        vip: 10,
+        remaining: 18
       },
-      speakers: ['Cultural Performers', 'Community Artists'],
-      expectedAttendees: 1000,
-      registrationLink: 'https://forms.gle/example',
-      registrationDeadline: 'April 18, 2024',
-      tags: ['Festival', 'Culture', 'Family'],
+      speakers: ['Leadership Team', 'Elderly Care Specialists'],
+      expectedAttendees: 35,
+      registrationLink: 'https://forms.gle/elderly-visitation',
+      registrationDeadline: 'April 10, 2025',
+      tags: ['Elderly Care', 'Community', 'Visitation'],
       agenda: [
-        '10:00 AM - Opening Ceremony',
-        '11:00 AM - Cultural Performances',
-        '1:00 PM - Community Lunch',
-        '3:00 PM - Art & Craft Workshops',
-        '5:00 PM - Closing Concert'
+        '10:00 AM - Welcome & Introductions',
+        '10:30 AM - Storytelling Circle',
+        '12:00 PM - Community Lunch',
+        '1:30 PM - Activities & Games',
+        '2:30 PM - Gift Distribution'
       ],
-      requirements: ['Register online', 'Bring family & friends', 'Dress comfortably']
+      requirements: ['Background check required', 'Bring a smile', 'Comfortable attire']
     },
     {
       id: 102,
-      title: 'Digital Literacy Workshop',
-      date: 'May 5, 2024',
-      time: '2:00 PM - 5:00 PM',
-      endDate: 'May 5, 2024',
-      location: 'Community Tech Center',
-      virtualLink: 'https://zoom.us/digital-literacy',
-      description: 'Learn essential digital skills for the modern world. Perfect for beginners and seniors.',
+      title: 'Students Mentorship Program',
+      date: 'May 20, 2025',
+      time: '9:00 AM - 4:00 PM',
+      endDate: 'May 20, 2025',
+      location: 'City University Auditorium',
+      virtualLink: 'https://zoom.us/mentorship',
+      description: 'One-day intensive mentorship program connecting students with industry leaders and executives. Career guidance, networking, and professional development workshops.',
       category: 'education',
       type: 'hybrid',
       status: 'upcoming',
-      image: 'https://i.postimg.cc/bN3FJw6N/digital-workshop.jpg',
+      image: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800',
       tickets: {
-        regular: 50,
-        vip: 0,
-        remaining: 32
+        regular: 100,
+        vip: 25,
+        remaining: 67
       },
-      speakers: ['Tech Experts', 'Senior Volunteers'],
-      expectedAttendees: 80,
-      registrationLink: 'https://forms.gle/digital-workshop',
-      registrationDeadline: 'May 3, 2024',
-      tags: ['Education', 'Technology', 'Workshop'],
+      speakers: ['CEO & Founders', 'Industry Leaders', 'HR Directors'],
+      expectedAttendees: 125,
+      registrationLink: 'https://forms.gle/mentorship-program',
+      registrationDeadline: 'May 15, 2025',
+      tags: ['Mentorship', 'Education', 'Youth'],
       agenda: [
-        '2:00 PM - Introduction to Digital World',
-        '2:30 PM - Internet Safety & Security',
-        '3:30 PM - Using Smartphones & Apps',
-        '4:30 PM - Q&A Session'
+        '9:00 AM - Keynote: Leadership Journey',
+        '10:30 AM - Breakout Mentorship Sessions',
+        '12:30 PM - Networking Lunch',
+        '2:00 PM - Resume Workshop',
+        '3:00 PM - Mock Interviews'
       ],
-      requirements: ['Basic smartphone knowledge', 'Register in advance', 'Optional: Bring your device']
+      requirements: ['Register online', 'Prepare your resume', 'Bring questions']
     },
     {
       id: 103,
-      title: 'Charity Marathon 2024',
-      date: 'June 15, 2024',
-      time: '7:00 AM - 12:00 PM',
-      endDate: 'June 15, 2024',
-      location: 'Riverside Park Trail',
+      title: 'Environment Conservation Initiative',
+      date: 'June 8, 2025',
+      time: '7:30 AM - 12:30 PM',
+      endDate: 'June 8, 2025',
+      location: 'Riverside Conservation Area',
       virtualLink: null,
-      description: 'Run for a cause! Join our annual charity marathon to raise funds for underprivileged children education.',
-      category: 'community',
+      description: 'Leadership-led environmental conservation day. Tree planting, river cleanup, and sustainability workshops with local community members.',
+      category: 'environment',
       type: 'in-person',
       status: 'upcoming',
-      image: 'https://i.postimg.cc/SRjZJbLv/marathon.jpg',
+      image: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800',
       tickets: {
-        regular: 200,
-        vip: 50,
-        remaining: 120
+        regular: 75,
+        vip: 15,
+        remaining: 42
       },
-      speakers: ['Athletes', 'Health Experts'],
-      expectedAttendees: 300,
-      registrationLink: 'https://forms.gle/charity-marathon',
-      registrationDeadline: 'June 10, 2024',
-      tags: ['Sports', 'Charity', 'Health'],
+      speakers: ['Environmental Scientists', 'Conservation Leaders'],
+      expectedAttendees: 90,
+      registrationLink: 'https://forms.gle/conservation-2025',
+      registrationDeadline: 'June 5, 2025',
+      tags: ['Environment', 'Conservation', 'Sustainability'],
       agenda: [
-        '7:00 AM - Registration & Warm-up',
-        '8:00 AM - 5K Race Start',
-        '9:00 AM - 10K Race Start',
-        '10:30 AM - Fun Run for Families',
-        '11:30 AM - Award Ceremony'
+        '7:30 AM - Registration & Briefing',
+        '8:00 AM - Tree Planting Session',
+        '10:00 AM - River Cleanup',
+        '11:30 AM - Sustainability Workshop',
+        '12:00 PM - Recognition & Lunch'
       ],
-      requirements: ['Medical clearance', 'Comfortable running shoes', 'Register with donation']
+      requirements: ['Outdoor attire', 'Sun protection', 'Bring water bottle']
     },
     {
       id: 104,
-      title: 'Environmental Sustainability Summit',
-      date: 'July 10-12, 2024',
-      time: '9:00 AM - 5:00 PM Daily',
-      endDate: 'July 12, 2024',
-      location: 'Convention Center & Online',
-      virtualLink: 'https://zoom.us/sustainability-summit',
-      description: 'Three-day summit bringing together experts, activists, and community leaders to discuss sustainable solutions.',
-      category: 'environment',
+      title: 'Annual General Meeting 2025',
+      date: 'December 10, 2025',
+      time: '10:00 AM - 5:00 PM',
+      endDate: 'December 10, 2025',
+      location: 'City Convention Center & Virtual',
+      virtualLink: 'https://zoom.us/agm-2025',
+      description: 'Annual General Meeting of LightCare leadership. Review of 2025 achievements, strategic planning for 2026, and board elections.',
+      category: 'community',
       type: 'hybrid',
       status: 'upcoming',
-      image: 'https://i.postimg.cc/SKqLgjys/spring.png',
+      image: 'https://images.unsplash.com/photo-1431540015161-0bf86838fb31?w=800',
       tickets: {
-        regular: 150,
-        vip: 75,
-        remaining: 89
+        regular: 200,
+        vip: 50,
+        remaining: 185
       },
-      speakers: ['Environmental Scientists', 'Policy Makers', 'Climate Activists'],
-      expectedAttendees: 300,
-      registrationLink: 'https://forms.gle/sustainability-summit',
-      registrationDeadline: 'July 5, 2024',
-      tags: ['Environment', 'Summit', 'Sustainability'],
+      speakers: ['Board of Directors', 'Executive Leadership', 'Keynote Speakers'],
+      expectedAttendees: 250,
+      registrationLink: 'https://forms.gle/agm-2025',
+      registrationDeadline: 'December 5, 2025',
+      tags: ['Leadership', 'Strategy', 'Annual Meeting'],
       agenda: [
-        'Day 1: Climate Change & Policy',
-        'Day 2: Green Technology',
-        'Day 3: Community Action Plans'
+        '10:00 AM - Welcome & Opening Remarks',
+        '10:30 AM - Annual Report Presentation',
+        '11:30 AM - Financial Review',
+        '1:00 PM - Networking Lunch',
+        '2:00 PM - Strategic Planning Session',
+        '3:30 PM - Board Elections',
+        '4:30 PM - Closing Ceremony'
       ],
-      requirements: ['Register for specific days', 'Business/student discounts available', 'Virtual attendance option']
-    },
-    // Add more upcoming events below this line
-    // Template for adding new upcoming event:
-    /*
-    {
-      id: [NEXT_ID],
-      title: 'Event Title',
-      date: 'Month Day, Year',
-      time: 'Start Time - End Time',
-      endDate: 'Month Day, Year',
-      location: 'Event Location',
-      virtualLink: 'zoom_link_or_null',
-      description: 'Event description here',
-      category: 'category', // community, health, education, environment
-      type: 'type', // in-person, virtual, hybrid
-      status: 'upcoming',
-      image: 'image_url',
-      tickets: { regular: 100, vip: 20, remaining: 80 },
-      speakers: ['Speaker 1', 'Speaker 2'],
-      expectedAttendees: 150,
-      registrationLink: 'registration_form_link',
-      registrationDeadline: 'Deadline Date',
-      tags: ['Tag1', 'Tag2'],
-      agenda: ['Time - Activity', 'Time - Activity'],
-      requirements: ['Req 1', 'Req 2']
-    },
-    */
+      requirements: ['Pre-registration required', 'Membership verification', 'Virtual option available']
+    }
   ];
 
   // ==================== END ADMIN SECTION ====================
@@ -320,12 +318,6 @@ const Events = () => {
     return date.getDate();
   };
 
-  const isEventUpcoming = (event) => {
-    const eventDate = new Date(event.date);
-    const today = new Date();
-    return eventDate >= today;
-  };
-
   const handleRegister = (eventId) => {
     if (registeredEvents.includes(eventId)) {
       setRegisteredEvents(registeredEvents.filter(id => id !== eventId));
@@ -356,20 +348,24 @@ const Events = () => {
     return (
       <div className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-500 group">
         {/* Event Status Badge */}
-        <div className={`absolute top-4 left-4 z-10 px-4 py-2 rounded-full text-sm font-bold ${isUpcoming ? 'bg-green-500 text-white' : 'bg-blue-600 text-white'}`}>
+        <div className={`absolute top-4 left-4 z-10 px-4 py-2 rounded-full text-sm font-bold ${
+          isUpcoming 
+            ? 'bg-gradient-to-r from-emerald-500 to-green-500 text-white' 
+            : 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white'
+        }`}>
           {isUpcoming ? 'UPCOMING' : 'PAST EVENT'}
         </div>
 
         {/* Quick Stats */}
         <div className="absolute top-4 right-4 z-10 flex items-center space-x-2">
           {isUpcoming ? (
-            <div className="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-medium">
-              <Ticket className="h-4 w-4 inline mr-1" />
+            <div className="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-medium shadow-lg">
+              <Ticket className="h-4 w-4 inline mr-1 text-emerald-500" />
               {event.tickets.remaining} left
             </div>
           ) : (
-            <div className="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-medium">
-              <Users className="h-4 w-4 inline mr-1" />
+            <div className="bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-medium shadow-lg">
+              <Users className="h-4 w-4 inline mr-1 text-blue-500" />
               {event.attendees} attended
             </div>
           )}
@@ -382,12 +378,18 @@ const Events = () => {
             alt={event.title}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
           
           {/* Date Overlay */}
-          <div className="absolute bottom-4 left-4 bg-white rounded-xl p-3 text-center shadow-lg">
+          <div className="absolute bottom-4 left-4 bg-white/95 backdrop-blur-sm rounded-xl p-3 text-center shadow-2xl">
             <div className="text-xs font-bold text-gray-500 uppercase">{getMonthName(event.date)}</div>
             <div className="text-2xl font-bold text-gray-900">{getDayNumber(event.date)}</div>
+          </div>
+
+          {/* Leadership Badge */}
+          <div className="absolute top-4 left-24 z-10 px-3 py-1 bg-gradient-to-r from-amber-500 to-orange-500 text-white rounded-full text-xs font-bold flex items-center shadow-lg">
+            <Crown className="h-3 w-3 mr-1" />
+            LEADERSHIP EVENT
           </div>
         </div>
 
@@ -457,7 +459,7 @@ const Events = () => {
                   className={`px-4 py-2 rounded-lg font-medium transition-all duration-300 ${
                     isRegistered
                       ? 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-                      : 'bg-gradient-to-r from-blue-600 to-blue-700 text-white hover:from-blue-700 hover:to-blue-800'
+                      : 'bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-700 hover:to-indigo-700 shadow-md hover:shadow-xl'
                   }`}
                 >
                   {isRegistered ? (
@@ -487,11 +489,11 @@ const Events = () => {
                   to={`/events/${event.id}`}
                   className="text-blue-600 hover:text-blue-700 font-medium flex items-center group/link"
                 >
-                  View Details
+                  View Impact Report
                   <ArrowRight className="h-4 w-4 ml-2 group-hover/link:translate-x-1 transition-transform" />
                 </Link>
-                <div className="text-sm text-gray-500">
-                  Completed successfully
+                <div className="text-sm text-gray-500 font-medium">
+                  ✓ Completed
                 </div>
               </>
             )}
@@ -504,54 +506,52 @@ const Events = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-white to-gray-50">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 py-20 overflow-hidden">
+      <section className="relative bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 py-20 overflow-hidden">
         {/* Animated Background Elements */}
         <div className="absolute inset-0">
-          <div className="absolute top-0 left-0 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
-          <div className="absolute top-0 right-0 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
-          <div className="absolute -bottom-8 left-20 w-72 h-72 bg-cyan-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
+          <div className="absolute top-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+          <div className="absolute top-0 right-0 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+          <div className="absolute -bottom-8 left-20 w-96 h-96 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
         </div>
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <div className="inline-flex items-center justify-center space-x-3 mb-8">
-              <div className="p-4 bg-gradient-to-r from-amber-500 to-orange-400 rounded-full shadow-2xl">
-                <Calendar className="h-10 w-10 text-white animate-pulse" />
+            <div className="inline-flex items-center justify-center space-x-4 mb-8">
+              <div className="p-4 bg-gradient-to-r from-amber-500 to-orange-500 rounded-full shadow-2xl">
+                <Crown className="h-12 w-12 text-white" />
               </div>
-              <div className="p-4 bg-gradient-to-r from-green-500 to-emerald-400 rounded-full shadow-2xl">
-                <Heart className="h-10 w-10 text-white" />
+              <div className="p-4 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full shadow-2xl">
+                <Users className="h-12 w-12 text-white" />
               </div>
-              <div className="p-4 bg-gradient-to-r from-purple-500 to-pink-400 rounded-full shadow-2xl">
-                <Users className="h-10 w-10 text-white" />
+              <div className="p-4 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full shadow-2xl">
+                <Target className="h-12 w-12 text-white" />
               </div>
             </div>
             
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
-              LightCare <span className="text-amber-300">Events</span>
+              LightCare <span className="text-amber-300">Leadership</span>
             </h1>
             
             <p className="text-2xl text-blue-200 max-w-3xl mx-auto leading-relaxed mb-10">
-              Join our community events, workshops, and activities. Make memories, create impact, and be part of something bigger.
+              Executive events, board meetings, and leadership initiatives driving positive change in our community.
             </p>
 
             {/* Event Stats */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-2xl mx-auto mb-12">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto mb-12">
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
-                <div className="text-3xl md:text-4xl font-bold text-white mb-2">{allEvents.length}</div>
+                <div className="text-3xl md:text-4xl font-bold text-white mb-2">8</div>
                 <div className="text-blue-200 font-medium">Total Events</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
-                <div className="text-3xl md:text-4xl font-bold text-white mb-2">{upcomingEvents.length}</div>
+                <div className="text-3xl md:text-4xl font-bold text-white mb-2">4</div>
                 <div className="text-green-200 font-medium">Upcoming</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
-                <div className="text-3xl md:text-4xl font-bold text-white mb-2">
-                  {allEvents.reduce((sum, event) => sum + (event.attendees || event.expectedAttendees || 0), 0).toLocaleString()}+
-                </div>
+                <div className="text-3xl md:text-4xl font-bold text-white mb-2">100+</div>
                 <div className="text-amber-200 font-medium">Participants</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/20">
-                <div className="text-3xl md:text-4xl font-bold text-white mb-2">{pastEvents.length}</div>
+                <div className="text-3xl md:text-4xl font-bold text-white mb-2">6</div>
                 <div className="text-purple-200 font-medium">Past Events</div>
               </div>
             </div>
@@ -562,16 +562,16 @@ const Events = () => {
                 onClick={() => setActiveTab('upcoming')}
                 className="bg-gradient-to-r from-amber-500 to-orange-500 text-white px-8 py-4 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all duration-300 flex items-center justify-center group"
               >
-                <Ticket className="h-6 w-6 mr-3" />
-                View Upcoming Events
+                <Calendar className="h-6 w-6 mr-3" />
+                View Leadership Events
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </a>
               <Link 
-                to="/donate"
-                className="bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all duration-300 flex items-center justify-center group"
+                to="/leadership"
+                className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all duration-300 flex items-center justify-center group"
               >
-                <Heart className="h-6 w-6 mr-3" />
-                Support Our Events
+                <Users className="h-6 w-6 mr-3" />
+                Meet Our Leaders
                 <ArrowRight className="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -589,7 +589,7 @@ const Events = () => {
                 <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
                 <input
                   type="text"
-                  placeholder="Search events by name, category, or speaker..."
+                  placeholder="Search leadership events..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className="w-full pl-12 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300"
@@ -600,9 +600,9 @@ const Events = () => {
             {/* Tab Navigation */}
             <div className="flex items-center space-x-2 bg-gray-100 p-1 rounded-xl">
               {[
-                { id: 'all', label: 'All Events', count: allEvents.length },
-                { id: 'upcoming', label: 'Upcoming', count: upcomingEvents.length },
-                { id: 'past', label: 'Past Events', count: pastEvents.length }
+                { id: 'all', label: 'All Events', count: 8 },
+                { id: 'upcoming', label: 'Upcoming', count: 4 },
+                { id: 'past', label: 'Past Events', count: 6 }
               ].map(tab => (
                 <button
                   key={tab.id}
@@ -639,7 +639,7 @@ const Events = () => {
           {/* Filter Panel */}
           {showFilters && (
             <div className="mt-6 p-6 bg-gray-50 rounded-2xl border border-gray-200 animate-fade-in">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">Category</label>
                   <select
@@ -649,7 +649,6 @@ const Events = () => {
                   >
                     <option value="all">All Categories</option>
                     <option value="community">Community</option>
-                    <option value="health">Health & Wellness</option>
                     <option value="education">Education</option>
                     <option value="environment">Environment</option>
                   </select>
@@ -665,19 +664,6 @@ const Events = () => {
                     <option value="in-person">In-Person</option>
                     <option value="virtual">Virtual</option>
                     <option value="hybrid">Hybrid</option>
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Date Range</label>
-                  <select
-                    value={filters.dateRange}
-                    onChange={(e) => setFilters({...filters, dateRange: e.target.value})}
-                    className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-                  >
-                    <option value="all">All Dates</option>
-                    <option value="this-month">This Month</option>
-                    <option value="next-3-months">Next 3 Months</option>
-                    <option value="past-6-months">Past 6 Months</option>
                   </select>
                 </div>
               </div>
@@ -702,41 +688,13 @@ const Events = () => {
             <div className="flex items-center justify-between mb-6">
               <div>
                 <h2 className="text-3xl font-bold text-gray-900">
-                  {activeTab === 'upcoming' ? 'Upcoming Events' : 
-                   activeTab === 'past' ? 'Past Events' : 'All Events'}
+                  {activeTab === 'upcoming' ? 'Upcoming Leadership Events' : 
+                   activeTab === 'past' ? 'Past Leadership Events' : 'All Leadership Events'}
                 </h2>
                 <p className="text-gray-600 mt-2">
                   {filteredEvents.length} events found
                   {searchQuery && ` for "${searchQuery}"`}
                 </p>
-              </div>
-              <div className="flex items-center space-x-4">
-                <button className="flex items-center text-gray-600 hover:text-gray-900">
-                  <Download className="h-5 w-5 mr-2" />
-                  Export List
-                </button>
-              </div>
-            </div>
-
-            {/* Quick Stats */}
-            <div className="flex flex-wrap gap-4 mb-8">
-              {activeTab === 'all' || activeTab === 'upcoming' ? (
-                <div className="bg-gradient-to-r from-green-50 to-emerald-50 border border-green-100 rounded-xl p-4">
-                  <div className="text-2xl font-bold text-green-700 mb-1">{upcomingEvents.length}</div>
-                  <div className="text-green-600 font-medium">Upcoming Events</div>
-                </div>
-              ) : null}
-              <div className="bg-gradient-to-r from-blue-50 to-cyan-50 border border-blue-100 rounded-xl p-4">
-                <div className="text-2xl font-bold text-blue-700 mb-1">
-                  {filteredEvents.filter(e => e.type === 'in-person').length}
-                </div>
-                <div className="text-blue-600 font-medium">In-Person Events</div>
-              </div>
-              <div className="bg-gradient-to-r from-purple-50 to-pink-50 border border-purple-100 rounded-xl p-4">
-                <div className="text-2xl font-bold text-purple-700 mb-1">
-                  {filteredEvents.filter(e => e.type === 'virtual' || e.type === 'hybrid').length}
-                </div>
-                <div className="text-purple-600 font-medium">Virtual/Hybrid</div>
               </div>
             </div>
           </div>
@@ -756,113 +714,105 @@ const Events = () => {
               <h3 className="text-2xl font-bold text-gray-900 mb-4">No Events Found</h3>
               <p className="text-gray-600 mb-8 max-w-md mx-auto">
                 {searchQuery 
-                  ? `No events match your search for "${searchQuery}". Try different keywords or clear your search.`
-                  : activeTab === 'upcoming' 
-                    ? 'No upcoming events scheduled at the moment. Check back soon!'
-                    : 'No past events available at the moment.'
+                  ? `No leadership events match your search for "${searchQuery}".`
+                  : 'No events available in this category.'
                 }
               </p>
-              <div className="space-x-4">
-                <button 
-                  onClick={() => {
-                    setSearchQuery('');
-                    setFilters({ category: 'all', type: 'all', dateRange: 'all' });
-                    setActiveTab('all');
-                  }}
-                  className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-6 py-3 rounded-lg font-medium hover:from-blue-700 hover:to-blue-800 transition-all duration-300"
-                >
-                  View All Events
-                </button>
-                {activeTab === 'upcoming' && (
-                  <Link
-                    to="/volunteer"
-                    className="inline-block bg-gradient-to-r from-green-600 to-emerald-600 text-white px-6 py-3 rounded-lg font-medium hover:from-green-700 hover:to-emerald-700 transition-all duration-300"
-                  >
-                    Become a Volunteer
-                  </Link>
-                )}
-              </div>
+              <button 
+                onClick={() => {
+                  setSearchQuery('');
+                  setFilters({ category: 'all', type: 'all', dateRange: 'all' });
+                  setActiveTab('all');
+                }}
+                className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-lg font-medium hover:from-blue-700 hover:to-indigo-700 transition-all duration-300"
+              >
+                View All Events
+              </button>
             </div>
           )}
 
-          {/* Admin Info Box */}
-          <div className="mt-16 bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-8">
-            <div className="flex items-center mb-6">
-              <div className="p-3 bg-gradient-to-r from-amber-400 to-orange-400 rounded-xl mr-4">
-                <Award className="h-8 w-8 text-white" />
+          {/* Leadership Gallery - 10 Images */}
+          <div className="mt-20">
+            <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center">Leadership in Action</h3>
+            <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1573497491765-dccce02f29df?w=400" alt="Leadership Meeting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">Board Meeting</span>
+                </div>
               </div>
-              <div>
-                <h3 className="text-2xl font-bold text-gray-900">Admin Information</h3>
-                <p className="text-gray-600">For adding or updating events</p>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400" alt="Team Retreat" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">Team Retreat</span>
+                </div>
               </div>
-            </div>
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-gray-200">
-                <h4 className="font-bold text-gray-900 mb-4 flex items-center">
-                  <Bell className="h-5 w-5 text-blue-600 mr-2" />
-                  To Add New Events:
-                </h4>
-                <ol className="space-y-3 text-gray-700">
-                  <li className="flex items-start">
-                    <span className="bg-blue-100 text-blue-600 rounded-full w-6 h-6 flex items-center justify-center mr-3 flex-shrink-0">1</span>
-                    Navigate to the Events component file
-                  </li>
-                  <li className="flex items-start">
-                    <span className="bg-blue-100 text-blue-600 rounded-full w-6 h-6 flex items-center justify-center mr-3 flex-shrink-0">2</span>
-                    Find the "UPCOMING EVENTS ARRAY" section
-                  </li>
-                  <li className="flex items-start">
-                    <span className="bg-blue-100 text-blue-600 rounded-full w-6 h-6 flex items-center justify-center mr-3 flex-shrink-0">3</span>
-                    Add new event object following the template
-                  </li>
-                  <li className="flex items-start">
-                    <span className="bg-blue-100 text-blue-600 rounded-full w-6 h-6 flex items-center justify-center mr-3 flex-shrink-0">4</span>
-                    Deploy the updated application
-                  </li>
-                </ol>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=400" alt="Children's Home" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">Children's Home</span>
+                </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-gray-200">
-                <h4 className="font-bold text-gray-900 mb-4 flex items-center">
-                  <Sparkles className="h-5 w-5 text-green-600 mr-2" />
-                  Quick Stats:
-                </h4>
-                <ul className="space-y-4">
-                  <li className="flex justify-between items-center">
-                    <span className="text-gray-700">Total Events:</span>
-                    <span className="font-bold text-gray-900">{allEvents.length}</span>
-                  </li>
-                  <li className="flex justify-between items-center">
-                    <span className="text-gray-700">Upcoming:</span>
-                    <span className="font-bold text-green-600">{upcomingEvents.length}</span>
-                  </li>
-                  <li className="flex justify-between items-center">
-                    <span className="text-gray-700">Past:</span>
-                    <span className="font-bold text-blue-600">{pastEvents.length}</span>
-                  </li>
-                  <li className="flex justify-between items-center">
-                    <span className="text-gray-700">Recent Update:</span>
-                    <span className="text-sm text-gray-500">Always up-to-date</span>
-                  </li>
-                </ul>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1576765975321-ef95ef12c475?w=400" alt="Elderly Visitation" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">Elderly Care</span>
+                </div>
+              </div>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400" alt="Mentorship" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">Mentorship</span>
+                </div>
+              </div>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400" alt="Environment Conservation" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">Conservation</span>
+                </div>
+              </div>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400" alt="Tree Planting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">Tree Planting</span>
+                </div>
+              </div>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400" alt="AGM" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">AGM 2024</span>
+                </div>
+              </div>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400" alt="Strategic Planning" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">Strategy</span>
+                </div>
+              </div>
+              <div className="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="https://images.unsplash.com/photo-1431540015161-0bf86838fb31?w=400" alt="Annual Meeting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
+                  <span className="text-white text-xs font-medium">AGM 2025</span>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Featured Upcoming Event */}
+      {/* Featured Upcoming Event - Elderly Visitation */}
       {upcomingEvents.length > 0 && (
         <section className="py-16 bg-gradient-to-br from-gray-50 to-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="bg-gradient-to-r from-blue-600 via-blue-700 to-indigo-800 rounded-3xl overflow-hidden shadow-2xl">
+            <div className="bg-gradient-to-r from-blue-600 via-indigo-700 to-purple-800 rounded-3xl overflow-hidden shadow-2xl">
               <div className="grid grid-cols-1 lg:grid-cols-2">
                 {/* Event Info */}
                 <div className="p-10 lg:p-12">
                   <div className="inline-flex items-center space-x-2 mb-6">
                     <div className="p-2 bg-white/20 backdrop-blur-sm rounded-lg">
-                      <Star className="h-6 w-6 text-white" />
+                      <Crown className="h-6 w-6 text-white" />
                     </div>
-                    <span className="text-white font-bold tracking-wider">FEATURED EVENT</span>
+                    <span className="text-white font-bold tracking-wider">FEATURED LEADERSHIP EVENT</span>
                   </div>
                   
                   <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
@@ -919,10 +869,10 @@ const Events = () => {
                     alt={upcomingEvents[0].title}
                     className="w-full h-full object-cover"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-l from-blue-600/50 to-transparent lg:hidden"></div>
+                  <div className="absolute inset-0 bg-gradient-to-l from-indigo-600/50 to-transparent lg:hidden"></div>
                   <div className="absolute bottom-6 left-6 lg:hidden">
-                    <div className="px-4 py-2 bg-white/90 backdrop-blur-sm rounded-full text-sm font-bold">
-                      <Ticket className="h-4 w-4 inline mr-2" />
+                    <div className="px-4 py-2 bg-white/90 backdrop-blur-sm rounded-full text-sm font-bold shadow-lg">
+                      <Ticket className="h-4 w-4 inline mr-2 text-emerald-500" />
                       {upcomingEvents[0].tickets.remaining} spots left
                     </div>
                   </div>
@@ -933,87 +883,106 @@ const Events = () => {
         </section>
       )}
 
-      {/* Event Types Overview */}
+      {/* Event Timeline */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-6">
-              Types of Events We Host
+              2025 Leadership Calendar
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              From community gatherings to educational workshops, we offer diverse events for everyone
+              Key leadership events and initiatives scheduled for the year
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              {
-                title: 'Community Gatherings',
-                description: 'Festivals, clean-ups, and social events that bring people together',
-                icon: <Users className="h-8 w-8" />,
-                color: 'from-blue-500 to-blue-600',
-                count: allEvents.filter(e => e.category === 'community').length
-              },
-              {
-                title: 'Health & Wellness',
-                description: 'Medical camps, fitness sessions, and mental health workshops',
-                icon: <Heart className="h-8 w-8" />,
-                color: 'from-green-500 to-emerald-600',
-                count: allEvents.filter(e => e.category === 'health').length
-              },
-              {
-                title: 'Educational Workshops',
-                description: 'Skill development, digital literacy, and learning sessions',
-                icon: <Award className="h-8 w-8" />,
-                color: 'from-purple-500 to-purple-600',
-                count: allEvents.filter(e => e.category === 'education').length
-              },
-              {
-                title: 'Environmental',
-                description: 'Sustainability talks, tree planting, and conservation activities',
-                icon: <Globe className="h-8 w-8" />,
-                color: 'from-amber-500 to-orange-600',
-                count: allEvents.filter(e => e.category === 'environment').length
-              }
-            ].map((type, index) => (
-              <div key={index} className="group bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-gray-100">
-                <div className={`inline-flex p-4 bg-gradient-to-r ${type.color} rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                  <div className="text-white">
-                    {type.icon}
-                  </div>
-                </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{type.title}</h3>
-                <p className="text-gray-600 mb-4">{type.description}</p>
-                <div className="text-2xl font-bold bg-gradient-to-r bg-clip-text text-transparent bg-gradient-to-r from-gray-800 to-gray-900">
-                  {type.count} Events
-                </div>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div className="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl p-6 text-center border border-amber-100">
+              <div className="w-16 h-16 bg-gradient-to-r from-amber-500 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Heart className="h-8 w-8 text-white" />
               </div>
-            ))}
+              <h3 className="text-xl font-bold text-gray-900 mb-2">April</h3>
+              <p className="text-gray-600">Elderly Visitation</p>
+              <p className="text-sm text-gray-500 mt-2">Golden Years Center</p>
+            </div>
+            
+            <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+              <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Users className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">May</h3>
+              <p className="text-gray-600">Students Mentorship</p>
+              <p className="text-sm text-gray-500 mt-2">City University</p>
+            </div>
+            
+            <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 text-center border border-green-100">
+              <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Globe className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">June</h3>
+              <p className="text-gray-600">Environment Conservation</p>
+              <p className="text-sm text-gray-500 mt-2">Riverside Park</p>
+            </div>
+            
+            <div className="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-6 text-center border border-purple-100">
+              <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Briefcase className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">December</h3>
+              <p className="text-gray-600">Annual General Meeting</p>
+              <p className="text-sm text-gray-500 mt-2">Convention Center</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership Impact Stats */}
+      <section className="py-16 bg-gradient-to-br from-gray-900 to-black">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="text-center">
+              <div className="text-5xl font-bold text-white mb-2">6</div>
+              <div className="text-amber-400 font-semibold text-lg">Past Leadership Events</div>
+              <p className="text-gray-400 mt-2">Successfully executed with measurable impact</p>
+            </div>
+            <div className="text-center">
+              <div className="text-5xl font-bold text-white mb-2">4</div>
+              <div className="text-green-400 font-semibold text-lg">Upcoming Initiatives</div>
+              <p className="text-gray-400 mt-2">Scheduled for 2025 leadership calendar</p>
+            </div>
+            <div className="text-center">
+              <div className="text-5xl font-bold text-white mb-2">100+</div>
+              <div className="text-blue-400 font-semibold text-lg">Leadership Participants</div>
+              <p className="text-gray-400 mt-2">Board members, executives, and volunteers</p>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Final CTA */}
-      <section className="py-20 bg-gradient-to-br from-blue-50 to-amber-50">
+      <section className="py-20 bg-gradient-to-br from-indigo-50 to-purple-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="relative mb-12">
-            <div className="absolute -inset-4 bg-gradient-to-r from-blue-400 to-amber-400 rounded-full blur-3xl opacity-30"></div>
+          <div className="relative">
+            <div className="absolute -inset-4 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full blur-3xl opacity-30"></div>
             <div className="relative bg-white rounded-3xl p-12 shadow-2xl">
+              <div className="inline-flex p-4 bg-gradient-to-r from-amber-500 to-orange-500 rounded-2xl mb-6">
+                <Crown className="h-12 w-12 text-white" />
+              </div>
+              
               <h2 className="text-4xl font-bold text-gray-900 mb-6">
-                Ready to Join Our Next Event?
+                Join LightsCare Leadership
               </h2>
               
               <p className="text-xl text-gray-700 mb-10 leading-relaxed">
-                Whether you want to attend, volunteer, or sponsor an event, we have opportunities for everyone to get involved.
+                Be part of our leadership initiatives and help shape the future of community service.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-6 justify-center">
                 <button
                   onClick={() => setActiveTab('upcoming')}
-                  className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-10 py-4 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all duration-300 flex items-center justify-center group"
+                  className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-10 py-4 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all duration-300 flex items-center justify-center group"
                 >
                   <Calendar className="h-6 w-6 mr-3" />
-                  View All Upcoming Events
+                  View Leadership Events
                   <ArrowRight className="h-5 w-5 ml-3 group-hover:translate-x-2 transition-transform" />
                 </button>
                 
@@ -1021,47 +990,10 @@ const Events = () => {
                   to="/contact"
                   className="bg-gradient-to-r from-amber-500 to-orange-500 text-white px-10 py-4 rounded-xl font-bold hover:shadow-2xl hover:scale-105 transition-all duration-300 flex items-center justify-center group"
                 >
-                  <Heart className="h-6 w-6 mr-3" />
-                  Sponsor an Event
+                  <Users className="h-6 w-6 mr-3" />
+                  Join Leadership
                   <ArrowRight className="h-5 w-5 ml-3 group-hover:translate-x-2 transition-transform" />
                 </Link>
-              </div>
-              
-              <div className="mt-10 pt-10 border-t border-gray-200">
-                <p className="text-gray-600">
-                  Need help finding the right event? <a href="#" className="text-blue-600 hover:text-blue-700 font-medium">Contact our event coordinator</a>
-                </p>
-              </div>
-            </div>
-          </div>
-          
-          {/* Admin Reminder */}
-          <div className="bg-gradient-to-r from-gray-900 to-black rounded-2xl p-8 text-left">
-            <div className="flex items-center mb-6">
-              <div className="p-3 bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl mr-4">
-                <Sparkles className="h-8 w-8 text-white" />
-              </div>
-              <div>
-                <h3 className="text-2xl font-bold text-white">For Administrators</h3>
-                <p className="text-gray-400">Quick reference for event management</p>
-              </div>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-300">
-              <div>
-                <h4 className="font-bold text-white mb-3">📝 To Add Events:</h4>
-                <ul className="space-y-2 text-sm">
-                  <li>1. Edit the upcomingEvents array in the code</li>
-                  <li>2. Follow the template provided</li>
-                  <li>3. Deploy updated application</li>
-                </ul>
-              </div>
-              <div>
-                <h4 className="font-bold text-white mb-3">🔄 Current Status:</h4>
-                <ul className="space-y-2 text-sm">
-                  <li>• Upcoming Events: {upcomingEvents.length}</li>
-                  <li>• Past Events: {pastEvents.length}</li>
-                  <li>• Last Updated: Always current</li>
-                </ul>
               </div>
             </div>
           </div>

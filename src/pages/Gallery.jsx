@@ -18,11 +18,11 @@ const Gallery = () => {
     {
       id: 1,
       category: 'events',
-      src: 'https://i.postimg.cc/rpX36QPx/bg-5.jpg',
+      src: 'https://i.postimg.cc/63c0LZHg/IMG-20260209-WA0013.jpg',
       title: 'Annual Charity Gala 2024',
       description: 'Our annual fundraising gala at the Grand Ballroom',
       date: 'Dec 15, 2024',
-      location: 'New York, USA',
+      location: ',Kenya',
       photographer: 'Alex Johnson',
       likes: 142,
       downloads: 56,
@@ -32,11 +32,11 @@ const Gallery = () => {
     {
       id: 2,
       category: 'community',
-      src: 'https://i.postimg.cc/kXJhyrPN/bg2.jpg',
+      src: 'https://i.postimg.cc/brRKndbw/IMG-20260209-WA0007.jpg',
       title: 'Community Health Camp',
       description: 'Free medical checkup camp in rural community',
       date: 'Nov 10, 2024',
-      location: 'Rural Kenya',
+      location: ' Kenya',
       photographer: 'Maria Garcia',
       likes: 89,
       downloads: 34,
@@ -46,12 +46,12 @@ const Gallery = () => {
     {
       id: 3,
       category: 'projects',
-      src: 'https://i.postimg.cc/mDkj4F8t/sustainability.jpg',
-      title: 'Sustainable Farming Project',
+      src: 'https://i.postimg.cc/3RfGxFSF/IMG-20260209-WA0011.jpg',
+      title: 'tree planting drive',
       description: 'Training farmers in sustainable agricultural practices',
       date: 'Oct 22, 2024',
-      location: 'Uganda',
-      photographer: 'David Kim',
+      location: 'Eldoret',
+      photographer: 'David Kimutai',
       likes: 156,
       downloads: 67,
       tags: ['agriculture', 'sustainability', 'training', 'farmers'],
@@ -60,11 +60,11 @@ const Gallery = () => {
     {
       id: 4,
       category: 'events',
-      src: 'https://i.postimg.cc/0jM0yq6j/bg7.jpg',
-      title: 'Beach Cleanup Drive',
+      src: 'https://i.postimg.cc/k51N2CDc/IMG-20260209-WA0008.jpg',
+      title: 'Childrens home visitation',
       description: 'Volunteers cleaning up coastal areas',
       date: 'Sep 18, 2024',
-      location: 'Mumbai, India',
+      location: 'Eldoret , Kenya',
       photographer: 'Raj Patel',
       likes: 203,
       downloads: 78,
@@ -74,8 +74,8 @@ const Gallery = () => {
     {
       id: 5,
       category: 'projects',
-      src: 'https://i.postimg.cc/fbY4k69p/bg9.jpg',
-      title: 'Education Program Success',
+      src: 'https://i.postimg.cc/pTS9HXr4/IMG-20260127-WA0013.jpg',
+      title: 'Elderly visistings',
       description: 'Students graduating from our scholarship program',
       date: 'Aug 30, 2024',
       location: 'Philippines',
@@ -85,6 +85,21 @@ const Gallery = () => {
       tags: ['education', 'students', 'graduation', 'success'],
       userUploaded: false
     },
+ {
+      id: 6,
+      category: 'projects',
+      src: 'https://i.postimg.cc/yNkgrZY2/IMG-20260209-WA0010.jpg',
+      title: 'Elderly visistings',
+      description: 'Students graduating from our scholarship program',
+      date: 'Aug 30, 2024',
+      location: 'Philippines',
+      photographer: 'Sarah Chen',
+      likes: 178,
+      downloads: 45,
+      tags: ['education', 'students', 'graduation', 'success'],
+      userUploaded: false
+    },
+
   ]);
   
   const [uploadForm, setUploadForm] = useState({
@@ -294,7 +309,7 @@ const Gallery = () => {
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-blue-900/90 to-blue-800/90 py-20">
         <div className="absolute inset-0 bg-cover bg-center opacity-20"
-          style={{ backgroundImage: `url('https://i.postimg.cc/3Nm0qr4J/bg.jpg')` }}>
+          style={{ backgroundImage: `url('https://i.postimg.cc/63c0LZHg/IMG-20260209-WA0013.jpg')` }}>
         </div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="mb-8">

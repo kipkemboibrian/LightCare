@@ -35,28 +35,28 @@ const Home = () => {
       text: "LightCare Foundation brought light to our community when we needed it most. Their dedication is truly inspiring.",
       author: "Joseph Kibet",
       role: "Community Leader",
-      image: "https://i.postimg.cc/Y2dC9pzC/testimonial1.jpg"
+      image: "https://i.postimg.cc/xjvKDLnT/IMG-20260214-WA0007.jpg"
     },
     {
       text: "The educational programs changed my children's future. Thank you for bringing hope to our family.",
       author: "Andrew Kiptoo",
       role: "Parent & Beneficiary",
-      image: "https://i.postimg.cc/TYjWvVXQ/testimonial2.jpg"
+      image: "https://i.postimg.cc/R0pgtKq2/IMG-20260214-WA0008-(1)-(1).jpg"
     },
     {
       text: "As a volunteer, I've witnessed firsthand the incredible impact LightCare makes every single day.",
       author: "Ann Barsulai",
       role: "Volunteer",
-      image: "https://i.postimg.cc/4yV7bjPN/testimonial3.jpg"
+      image: "https://i.postimg.cc/63MsPyj6/trashed-1773689784-IMG-20260214-WA0012-(1)-(1)-(1).jpg"
     }
   ];
 
   const impactImages = [
     "https://i.postimg.cc/kXJhyrPN/bg2.jpg",
-    "https://i.postimg.cc/7ZC9Bwsf/bg3.jpg",
-    "https://i.postimg.cc/fbY4k69p/bg9.jpg",
-    "https://i.postimg.cc/rpX36QPx/bg-5.jpg",
-    "https://i.postimg.cc/0jM0yq6j/bg7.jpg"
+    "https://i.postimg.cc/GmvST41D/IMG-20260209-WA0009.jpg",
+    "https://i.postimg.cc/vmV9ZnF9/IMG-20260209-WA0005.jpg",
+    "https://i.postimg.cc/k51N2CDc/IMG-20260209-WA0008.jpg",
+    "https://i.postimg.cc/LXSq403f/IMG-20260209-WA0001.jpg"
   ];
 
   // Auto-rotate quotes
@@ -120,7 +120,7 @@ const Home = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-fixed"
           style={{
-            backgroundImage: `url('https://i.postimg.cc/3Nm0qr4J/bg.jpg')`,
+            backgroundImage: `url('https://i.postimg.cc/GmvST41D/IMG-20260209-WA0009.jpg')`,
             backgroundBlendMode: 'overlay',
             backgroundColor: 'rgba(0, 0, 0, 0.5)'
           }}
@@ -392,7 +392,7 @@ const Home = () => {
                 color: "from-red-500 to-red-600",
                 bgColor: "bg-red-50",
                 achievements: ["50,000+ medical services", "100+ health camps", "5,000+ families supported"],
-                image: "https://i.postimg.cc/B6QXgcsR/bg-5.jpg",
+                image: "https://i.postimg.cc/3xpJyFNH/IMG-20260209-WA0014.jpg",
                 link: "/programs/health"
               },
               {
@@ -402,7 +402,7 @@ const Home = () => {
                 color: "from-green-500 to-green-600",
                 bgColor: "bg-green-50",
                 achievements: ["100+ green projects", "500+ trees planted", "20+ sustainable farms"],
-                image: "https://i.postimg.cc/nLNJ2rMw/glow.png",
+                image: "https://i.postimg.cc/C1htgS9V/IMG-20260209-WA0006.jpg",
                 link: "/programs/sustainability"
               }
             ].map((program, index) => (

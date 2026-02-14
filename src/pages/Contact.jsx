@@ -241,7 +241,7 @@ const Contact = () => {
                           value={formData.phone}
                           onChange={handleChange}
                           className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                          placeholder="+254 701 766 236"
+                          placeholder="+254 785 262 817"
                         />
                       </div>
                       <div>
@@ -315,7 +315,7 @@ const Contact = () => {
                           Call Now
                         </button>
                       </div>
-                      <p className="text-blue-200">+254 701 766 236</p>
+                      <p className="text-blue-200">+254 785 262 817</p>
                     </div>
 
                     <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4">
@@ -459,7 +459,7 @@ const Contact = () => {
                     onClick={() => window.open('tel:+254701766236', '_self')}
                     className="text-blue-600 hover:text-blue-700 font-medium text-sm"
                   >
-                    +254 701 766 236 →
+                    +254 785 262 817 →
                   </button>
                 </div>
 
@@ -569,7 +569,7 @@ const Contact = () => {
             <div className="bg-white rounded-2xl p-6 shadow-lg">
               <h3 className="font-bold text-gray-900 mb-3">What's the best way to reach you?</h3>
               <p className="text-gray-600">
-                For immediate assistance, WhatsApp is fastest (+254 701 766 236). For detailed inquiries, email us at info@lightcarefoundation.org.
+                For immediate assistance, WhatsApp is fastest (+254 785 262 817). For detailed inquiries, email us at info@lightcarefoundation.org.
               </p>
             </div>
             
@@ -619,7 +619,7 @@ const Contact = () => {
                 className="w-full bg-white text-red-600 px-8 py-4 rounded-xl font-bold hover:bg-gray-100 transition-all duration-300 hover:scale-105 shadow-lg text-lg flex items-center justify-center"
               >
                 <Phone className="h-6 w-6 mr-3" />
-                Emergency Call: +254 701 766 236
+                Emergency Call: +254 785 262 817
               </button>
               
               <button 

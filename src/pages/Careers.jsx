@@ -85,7 +85,7 @@ const Careers = () => {
       title: 'Finance Analyst',
       category: 'finance',
       type: 'fulltime',
-      location: 'New York, USA',
+      location: 'Metkei , Kenya',
       salary: '$70,000 - $90,000',
       description: 'Manage financial reporting and analysis for our international programs.',
       requirements: ['CPA certification', '5+ years non-profit finance', 'International experience'],

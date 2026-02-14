@@ -38,7 +38,7 @@ const Events = () => {
       category: 'community',
       type: 'in-person',
       status: 'past',
-      image: 'https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=800',
+      image: 'https://i.postimg.cc/k51N2CDc/IMG-20260209-WA0008.jpg',
       speakers: ['Leadership Team', 'Board Members'],
       attendees: 28,
       registrationLink: null,
@@ -61,12 +61,12 @@ const Events = () => {
       time: '10:00 AM - 4:00 PM',
       endDate: 'December 5, 2024',
       location: 'Grand Convention Center',
-      virtualLink: 'https://zoom.us/agm-2024',
+      virtualLink: 'https://i.postimg.cc/7ZcYhQwT/IMG-20260209-WA0012.jpg',
       description: 'Annual General Meeting bringing together leadership, stakeholders, and partners to review 2024 achievements and chart the roadmap for 2025.',
       category: 'community',
       type: 'hybrid',
       status: 'past',
-      image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?w=800',
+      image: 'https://i.postimg.cc/7ZcYhQwT/IMG-20260209-WA0012.jpg',
       speakers: ['Board of Directors', 'Executive Leadership'],
       attendees: 156,
       registrationLink: null,
@@ -94,7 +94,7 @@ const Events = () => {
       category: 'environment',
       type: 'in-person',
       status: 'past',
-      image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800',
+      image: 'https://i.postimg.cc/3RfGxFSF/IMG-20260209-WA0011.jpg',
       speakers: ['Environmental Committee', 'Sustainability Experts'],
       attendees: 45,
       registrationLink: null,
@@ -154,7 +154,7 @@ const Events = () => {
       category: 'community',
       type: 'in-person',
       status: 'upcoming',
-      image: 'https://images.unsplash.com/photo-1576765975321-ef95ef12c475?w=800',
+      image: 'https://i.postimg.cc/pTS9HXr4/IMG-20260127-WA0013.jpg',
       tickets: {
         regular: 25,
         vip: 10,
@@ -174,38 +174,7 @@ const Events = () => {
       ],
       requirements: ['Background check required', 'Bring a smile', 'Comfortable attire']
     },
-    {
-      id: 102,
-      title: 'Students Mentorship Program',
-      date: 'May 20, 2025',
-      time: '9:00 AM - 4:00 PM',
-      endDate: 'May 20, 2025',
-      location: 'City University Auditorium',
-      virtualLink: 'https://zoom.us/mentorship',
-      description: 'One-day intensive mentorship program connecting students with industry leaders and executives. Career guidance, networking, and professional development workshops.',
-      category: 'education',
-      type: 'hybrid',
-      status: 'upcoming',
-      image: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800',
-      tickets: {
-        regular: 100,
-        vip: 25,
-        remaining: 67
-      },
-      speakers: ['CEO & Founders', 'Industry Leaders', 'HR Directors'],
-      expectedAttendees: 125,
-      registrationLink: 'https://forms.gle/mentorship-program',
-      registrationDeadline: 'May 15, 2025',
-      tags: ['Mentorship', 'Education', 'Youth'],
-      agenda: [
-        '9:00 AM - Keynote: Leadership Journey',
-        '10:30 AM - Breakout Mentorship Sessions',
-        '12:30 PM - Networking Lunch',
-        '2:00 PM - Resume Workshop',
-        '3:00 PM - Mock Interviews'
-      ],
-      requirements: ['Register online', 'Prepare your resume', 'Bring questions']
-    },
+
     {
       id: 103,
       title: 'Environment Conservation Initiative',
@@ -218,7 +187,7 @@ const Events = () => {
       category: 'environment',
       type: 'in-person',
       status: 'upcoming',
-      image: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800',
+      image: 'https://i.postimg.cc/C1htgS9V/IMG-20260209-WA0006.jpg',
       tickets: {
         regular: 75,
         vip: 15,
@@ -240,7 +209,7 @@ const Events = () => {
     },
     {
       id: 104,
-      title: 'Annual General Meeting 2025',
+      title: 'Annual General Meeting 2026',
       date: 'December 10, 2025',
       time: '10:00 AM - 5:00 PM',
       endDate: 'December 10, 2025',
@@ -250,7 +219,7 @@ const Events = () => {
       category: 'community',
       type: 'hybrid',
       status: 'upcoming',
-      image: 'https://images.unsplash.com/photo-1431540015161-0bf86838fb31?w=800',
+      image: 'https://i.postimg.cc/GmvST41D/IMG-20260209-WA0009.jpg',
       tickets: {
         regular: 200,
         vip: 50,
@@ -736,61 +705,61 @@ const Events = () => {
             <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center">Leadership in Action</h3>
             <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1573497491765-dccce02f29df?w=400" alt="Leadership Meeting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/3wRJx5sr/IMG-20260214-WA0009-(1)-(1).jpg" alt="Leadership Meeting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">Board Meeting</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400" alt="Team Retreat" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/WzGzBmZ2/IMG-20260214-WA0004.jpg" alt="Team Retreat" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">Team Retreat</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=400" alt="Children's Home" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/K8HGspWB/IMG-20260214-WA0003-(2)-(1).jpg" alt="Children's Home" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">Children's Home</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1576765975321-ef95ef12c475?w=400" alt="Elderly Visitation" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/R0pgtKq2/IMG-20260214-WA0008-(1)-(1).jpg" alt="Elderly Visitation" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">Elderly Care</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400" alt="Mentorship" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/xjvKDLnT/IMG-20260214-WA0007.jpg" alt="Mentorship" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">Mentorship</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400" alt="Environment Conservation" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/HnNJ4Wby/IMG-20260214-WA0006-(1).jpg" alt="Environment Conservation" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">Conservation</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400" alt="Tree Planting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/5yghZjs6/IMG-20260214-WA0005-(1)-(1).jpg" alt="Tree Planting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">Tree Planting</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400" alt="AGM" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/vH9qg4rH/IMG-20260214-WA0011.jpg" alt="AGM" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">AGM 2024</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400" alt="Strategic Planning" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/63MsPyj6/trashed-1773689784-IMG-20260214-WA0012-(1)-(1)-(1).jpg" alt="Strategic Planning" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">Strategy</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1431540015161-0bf86838fb31?w=400" alt="Annual Meeting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
+                <img src="https://i.postimg.cc/pr1Hmpz7/IMG-20260214-WA0023.jpg" alt="Annual Meeting" className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center p-2">
                   <span className="text-white text-xs font-medium">AGM 2025</span>
                 </div>

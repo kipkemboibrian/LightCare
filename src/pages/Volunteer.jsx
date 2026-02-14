@@ -533,7 +533,7 @@ const Volunteer = () => {
                   </a>
                   <a href="tel:+254701766236" className="flex items-center text-blue-600 hover:text-blue-700">
                     <Phone className="h-4 w-4 mr-2" />
-                    +254 701 766 236
+                    +254 785 262 817
                   </a>
                   <a href="https://wa.me/254701766236" target="_blank" rel="noopener noreferrer" className="flex items-center text-green-600 hover:text-green-700">
                     <MessageCircle className="h-4 w-4 mr-2" />

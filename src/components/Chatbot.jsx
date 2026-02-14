@@ -129,7 +129,7 @@ const Chatbot = () => {
         "How to donate?": "You can donate through our secure M-Pesa STK Push system on the Donate page. Simply click 'Donate Now' in the navigation! 💙",
         "Become a volunteer?": "We'd love to have you join our volunteer team! Visit the Volunteer page to see current opportunities and sign up. 🤝",
         "Programs overview?": "We run 5 main programs: Education, Healthcare, Sustainability, Children's Welfare, and Community Development. Visit the Programs page for details! 🌟",
-        "Contact information?": "You can reach us at +254 701 766 236 or info@lightcare.org. Our office is at KVDA Plaza, Eldoret, Kenya. 📞"
+        "Contact information?": "You can reach us at +254 785  262 817 or info@lightcare.org. Our office is at KVDA Plaza, Eldoret, Kenya. 📞"
       };
       
       const botMessage = {

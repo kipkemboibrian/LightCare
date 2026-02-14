@@ -51,7 +51,7 @@ const Navbar = () => {
     { name: 'Team', path: '/team', icon: <Users className="h-4 w-4" />, color: 'text-purple-600', bg: 'bg-purple-50' },
     { name: 'Events', path: '/events', icon: <Calendar className="h-4 w-4" />, color: 'text-green-600', bg: 'bg-green-50' },
     { name: 'Gallery', path: '/gallery', icon: <ImageIcon className="h-4 w-4" />, color: 'text-indigo-600', bg: 'bg-indigo-50' },
-    { name: 'Blog', path: '/blog', icon: <BookOpen className="h-4 w-4" />, color: 'text-red-600', bg: 'bg-red-50' },
+    
   ];
 
   // Programs sub-items
@@ -79,7 +79,7 @@ const Navbar = () => {
 
   // Contact Info (removed location, WhatsApp - only keeping Call Us)
   const contactInfo = [
-    { label: 'Call Us', value: '+254 701 766 236', icon: Phone, color: 'text-blue-600', link: 'tel:+254701766236' },
+    { label: 'Call Us', value: '+254 785 262 817', icon: Phone, color: 'text-blue-600', link: 'tel:+254785262817' },
   ];
 
   const handleOpenChat = () => {
@@ -516,7 +516,7 @@ const Navbar = () => {
                   </div>
                   <div>
                     <div className="text-sm font-medium text-gray-900">Call Us</div>
-                    <div className="text-xs text-blue-600 font-medium">+254 701 766 236</div>
+                    <div className="text-xs text-blue-600 font-medium">+254 785 262 </div>
                   </div>
                 </div>
                 <ArrowRight className="h-4 w-4 text-gray-400 group-hover/contact:text-blue-500 transition-colors" />

@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import { 
   Heart, Users, Globe, Mail, Phone, MapPin, 
   Facebook, Twitter, Instagram, Linkedin, Youtube,
-  ArrowRight, Shield, Sparkles, BookOpen, Calendar
+  ArrowRight, Shield, Sparkles, BookOpen, Calendar,
+  Music2
 } from 'lucide-react';
 
 const Footer = () => {
@@ -33,7 +34,6 @@ const Footer = () => {
     {
       title: 'Resources',
       links: [
-        { name: 'Blog', path: '/blog' },
         { name: 'Impact Stories', path: '/stories' },
         { name: 'Gallery', path: '/gallery' },
         { name: 'FAQ', path: '/faq' },
@@ -43,11 +43,30 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { name: 'Facebook', icon: Facebook, color: 'text-blue-600 hover:text-blue-700', link: '#' },
-    { name: 'Twitter', icon: Twitter, color: 'text-sky-500 hover:text-sky-600', link: '#' },
-    { name: 'Instagram', icon: Instagram, color: 'text-pink-600 hover:text-pink-700', link: '#' },
-    { name: 'LinkedIn', icon: Linkedin, color: 'text-blue-700 hover:text-blue-800', link: '#' },
-    { name: 'YouTube', icon: Youtube, color: 'text-red-600 hover:text-red-700', link: '#' },
+    { 
+      name: 'Facebook', 
+      icon: Facebook, 
+      color: 'text-blue-600 hover:text-blue-700', 
+      link: 'https://www.facebook.com/profile.php?id=61565108285615' 
+    },
+    { 
+      name: 'TikTok', 
+      icon: Music2, 
+      color: 'text-black hover:text-gray-700', 
+      link: 'https://www.tiktok.com/@lightscarefoundation?_r=1&_t=ZS-93vKiCSsGTy' 
+    },
+    { 
+      name: 'Instagram', 
+      icon: Instagram, 
+      color: 'text-pink-600 hover:text-pink-700', 
+      link: 'https://www.instagram.com/lightscare_foundation?igsh=aHF4bmpsc2NhdmIx' 
+    },
+    { 
+      name: 'Twitter (X)', 
+      icon: Twitter, 
+      color: 'text-sky-500 hover:text-sky-600', 
+      link: 'https://x.com/LightscareF' 
+    },
   ];
 
   return (
@@ -72,7 +91,7 @@ const Footer = () => {
                   </div>
                 </div>
                 <div>
-                  <div className="text-xl font-black">LightCare</div>
+                  <div className="text-xl font-black">LightsCare</div>
                   <div className="text-xs font-bold text-blue-300 tracking-widest">FOUNDATION</div>
                 </div>
               </Link>
@@ -85,15 +104,15 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <Phone className="h-4 w-4 text-amber-400" />
-                <span className="text-sm">+254 701 766 236</span>
+                <span className="text-sm">+254 785 262 817</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="h-4 w-4 text-amber-400" />
-                <span className="text-sm">info@lightcare.org</span>
+                <span className="text-sm">lightscaref@gmail.com</span>
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="h-4 w-4 text-amber-400" />
-                <span className="text-sm">KVDA Plaza, Eldoret, Kenya</span>
+                <span className="text-sm">30100-Eldoret, Kenya</span>
               </div>
             </div>
           </div>
@@ -137,10 +156,13 @@ const Footer = () => {
                   href={social.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${social.color} transition-colors p-2 hover:bg-white/10 rounded-lg`}
+                  className={`${social.color} transition-colors p-2 hover:bg-white/10 rounded-lg relative group`}
                   aria-label={social.name}
                 >
                   <social.icon className="h-5 w-5" />
+                  <span className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 text-xs text-white bg-gray-800 px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+                    {social.name}
+                  </span>
                 </a>
               ))}
             </div>

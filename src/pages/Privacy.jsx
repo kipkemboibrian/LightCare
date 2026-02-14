@@ -198,7 +198,7 @@ You can control cookies through your browser settings. Note that disabling cooki
                     <p className="text-gray-700 mb-4">
                       <strong>LightCare International</strong><br />
                       123 Charity Street<br />
-                      New York, NY 10001<br />
+                      Eldoret , Kenya 10001<br />
                       United States
                     </p>
                   </div>

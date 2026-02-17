@@ -37,7 +37,7 @@ const Team = () => {
       id: 2,
       name: 'Caren Yego',
       role: 'Secretary General',
-      bio: 'Leading organizational strategy and global partnerships with 15+ years of experience',
+      bio: 'Leading organizational strategy and global partnerships .',
       image: 'https://i.postimg.cc/WzGzBmZ2/IMG-20260214-WA0004.jpg',
       department: 'leadership',
       location: 'Eldoret, Kenya',

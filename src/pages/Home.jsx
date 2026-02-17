@@ -32,7 +32,7 @@ const Home = () => {
 
   const testimonials = [
     {
-      text: "LightCare Foundation brought light to our community when we needed it most. Their dedication is truly inspiring.",
+      text: "LightsCare Foundation brought light to our community when we needed it most. Their dedication is truly inspiring.",
       author: "Joseph Kibet",
       role: "Community Leader",
       image: "https://i.postimg.cc/xjvKDLnT/IMG-20260214-WA0007.jpg"
@@ -44,7 +44,7 @@ const Home = () => {
       image: "https://i.postimg.cc/R0pgtKq2/IMG-20260214-WA0008-(1)-(1).jpg"
     },
     {
-      text: "As a volunteer, I've witnessed firsthand the incredible impact LightCare makes every single day.",
+      text: "As a volunteer, I've witnessed firsthand the incredible impact LightsCare makes every single day.",
       author: "Ann Barsulai",
       role: "Volunteer",
       image: "https://i.postimg.cc/63MsPyj6/trashed-1773689784-IMG-20260214-WA0012-(1)-(1)-(1).jpg"
@@ -151,7 +151,7 @@ const Home = () => {
               <div className="absolute -inset-4 bg-gradient-to-r from-blue-500 to-amber-500 rounded-full blur opacity-20 animate-pulse"></div>
               <img 
                 src="https://i.postimg.cc/SNFzPCgC/Whats-App-Image-2026-01-27-at-9-55-59-PM.jpg" 
-                alt="LightCare Foundation Logo" 
+                alt="LightsCare Foundation Logo" 
                 className="h-28 w-auto relative z-10 drop-shadow-2xl"
               />
               <div className="absolute -top-2 -right-2">
@@ -422,7 +422,7 @@ const Home = () => {
                     {program.icon}
                   </div>
                   <div className="absolute bottom-6 left-6">
-                    <div className="text-white text-sm font-semibold tracking-wider">LIGHTCARE PROGRAM</div>
+                    <div className="text-white text-sm font-semibold tracking-wider">LIGHTSCARE PROGRAM</div>
                   </div>
                 </div>
                 
@@ -626,7 +626,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* LIGHTCARE EVENTS VIDEO SECTION - NEW ADDITION */}
+      {/* LIGHTSCARE EVENTS VIDEO SECTION - NEW ADDITION */}
       <section className="py-20 bg-gradient-to-br from-gray-50 to-white relative overflow-hidden">
         {/* Background decorative elements */}
         <div className="absolute top-0 right-0 w-64 h-64 bg-blue-100 rounded-full blur-3xl opacity-30 -translate-y-32 translate-x-32"></div>
@@ -638,10 +638,10 @@ const Home = () => {
               <Play className="h-8 w-8 text-white" />
             </div>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">
-              Experience LightCare Events
+              Experience LightsCare Events
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-4">
-              Watch how we conduct our transformative events in the LightCare style
+              Watch how we conduct our transformative events in the LightaCare style
             </p>
             <div className="flex items-center justify-center space-x-4 text-gray-500">
               <div className="flex items-center">
@@ -668,7 +668,7 @@ const Home = () => {
                 width="100%"
                 height="100%"
                 src="https://www.youtube.com/embed/3E20r534TjU?list=RD3E20r534TjU&autoplay=1&mute=1&loop=1&playlist=3E20r534TjU&controls=0&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&disablekb=1"
-                title="LightCare Foundation Events Experience"
+                title="LightsCare Foundation Events Experience"
                 frameBorder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
@@ -695,7 +695,7 @@ const Home = () => {
                       Our Event Experience
                     </h3>
                     <p className="text-gray-300 max-w-2xl">
-                      This silent, looping video showcases the LightCare approach: creating calm, inspiring 
+                      This silent, looping video showcases the LightsCare approach: creating calm, inspiring 
                       environments where meaningful connections and positive change can flourish.
                     </p>
                   </div>

@@ -49,40 +49,35 @@ const Donate = () => {
   ];
 
   const impactStories = [
-    {
+   
+     {
       id: 1,
-      title: "Sarah's Education Journey",
-      amount: 2500,
-      description: "Covered a year of school fees, books, and uniform for Sarah, a bright student from Kibera who now dreams of becoming a doctor.",
-      image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=500&fit=crop",
-      author: "Maria Rodriguez",
-      authorRole: "Education Program Director",
-      authorAvatar: "https://images.unsplash.com/photo-1494790108755-2616b786d4d3?w=400&h=400&fit=crop",
-      date: "Nov 15, 2024",
-      readTime: "5 min read",
-      likes: 142,
-      comments: 23,
-      views: 1256,
-      tags: ['education', 'children', 'transformation', 'hope'],
-      featured: true,
+      category: 'community',
+      src: 'https://i.postimg.cc/brRKndbw/IMG-20260209-WA0007.jpg',
+      title: 'Community Health Camp',
+      description: 'Free medical checkup camp in rural community',
+      date: 'Nov 10, 2024',
+      location: ' Kenya',
+      photographer: 'Maria Garcia',
+      likes: 89,
+      downloads: 34,
+      tags: ['health', 'medical', 'community', 'rural'],
+      userUploaded: false
     },
     {
       id: 2,
-      title: "Clean Water for Nyalenda Village",
-      amount: 15000,
-      description: "Installed a clean water system serving 200 families, reducing waterborne diseases by 80% and saving women 3 hours daily.",
-      image: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&h=500&fit=crop",
-      author: "James Wilson",
-      authorRole: "Water Project Manager",
-      authorAvatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop",
-      date: "Nov 10, 2024",
-      readTime: "8 min read",
-      likes: 203,
-      comments: 28,
-      views: 1567,
-      tags: ['water', 'health', 'sustainability', 'community'],
-      featured: true,
-    }
+      category: 'projects',
+      src: 'https://i.postimg.cc/3RfGxFSF/IMG-20260209-WA0011.jpg',
+      title: 'tree planting drive',
+      description: 'Training farmers in sustainable agricultural practices',
+      date: 'Oct 22, 2024',
+      location: 'Eldoret',
+      photographer: 'David Kimutai',
+      likes: 156,
+      downloads: 67,
+      tags: ['agriculture', 'sustainability', 'training', 'farmers'],
+      userUploaded: false
+    },
   ];
 
   const handleDonorInfoChange = (field, value) => {
@@ -255,7 +250,7 @@ const Donate = () => {
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-blue-900/90 to-blue-800/90 py-20">
         <div className="absolute inset-0 bg-cover bg-center opacity-20"
-          style={{ backgroundImage: `url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=2000&q=80')` }}>
+          style={{ backgroundImage: `url('https://i.postimg.cc/brRKndbw/IMG-20260209-WA0007.jpg')` }}>
         </div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="mb-8">

@@ -12,7 +12,7 @@ const Chatbot = () => {
   const [isOnline, setIsOnline] = useState(true);
   const [message, setMessage] = useState('');
   const [messages, setMessages] = useState([
-    { id: 1, text: "Hello! 👋 I'm your LightCare assistant. How can I help you today?", sender: 'bot', timestamp: new Date(Date.now() - 60000) },
+    { id: 1, text: "Hello! 👋 I'm your LightsCare assistant. How can I help you today?", sender: 'bot', timestamp: new Date(Date.now() - 60000) },
     { id: 2, text: "You can ask me about donations, programs, volunteering, or anything else!", sender: 'bot', timestamp: new Date(Date.now() - 30000) }
   ]);
   const [typing, setTyping] = useState(false);
@@ -129,7 +129,7 @@ const Chatbot = () => {
         "How to donate?": "You can donate through our secure M-Pesa STK Push system on the Donate page. Simply click 'Donate Now' in the navigation! 💙",
         "Become a volunteer?": "We'd love to have you join our volunteer team! Visit the Volunteer page to see current opportunities and sign up. 🤝",
         "Programs overview?": "We run 5 main programs: Education, Healthcare, Sustainability, Children's Welfare, and Community Development. Visit the Programs page for details! 🌟",
-        "Contact information?": "You can reach us at +254 785  262 817 or info@lightcare.org. Our office is at KVDA Plaza, Eldoret, Kenya. 📞"
+        "Contact information?": "You can reach us at +254 785  262 817 or info@lightscare.org. Our office is at KVDA Plaza, Eldoret, Kenya. 📞"
       };
       
       const botMessage = {
@@ -198,7 +198,7 @@ const Chatbot = () => {
                   <div className={`absolute -bottom-1 -right-1 h-3 w-3 ${isOnline ? 'bg-green-400' : 'bg-gray-400'} rounded-full border-2 border-blue-600`}></div>
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-white">LightCare Assistant</h3>
+                  <h3 className="text-lg font-bold text-white">LightsCare Assistant</h3>
                   <div className="flex items-center space-x-2">
                     <div className={`h-2 w-2 rounded-full ${isOnline ? 'bg-green-400' : 'bg-gray-400'}`}></div>
                     <span className="text-sm text-blue-200">
@@ -236,7 +236,7 @@ const Chatbot = () => {
                     <div>
                       <h4 className="font-bold text-gray-900 mb-1">Hi there! 👋</h4>
                       <p className="text-sm text-gray-600">
-                        I'm here to help you learn about LightCare Foundation and how you can make a difference.
+                        I'm here to help you learn about LightsCare Foundation and how you can make a difference.
                       </p>
                     </div>
                   </div>

@@ -37,7 +37,7 @@ const Privacy = () => {
                   <Lock className="h-8 w-8 text-blue-600" />
                 </div>
                 <p className="text-gray-700 text-lg leading-relaxed">
-                  At LightCare International, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our services.
+                  At LightsCare International, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our services.
                 </p>
               </div>
 

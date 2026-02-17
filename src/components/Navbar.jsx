@@ -104,7 +104,7 @@ const Navbar = () => {
                   <div className="w-10 h-10 md:w-12 md:h-12 flex items-center justify-center p-1">
                     <img 
                       src="https://i.postimg.cc/SNFzPCgC/Whats-App-Image-2026-01-27-at-9-55-59-PM.jpg" 
-                      alt="LightCare Foundation Logo"
+                      alt="LightsCare Foundation Logo"
                       className="w-full h-full object-contain transform group-hover:scale-110 transition-transform duration-300"
                     />
                   </div>
@@ -115,7 +115,7 @@ const Navbar = () => {
               <div className="flex flex-col">
                 <div className="flex items-center">
                   <span className="text-xl md:text-2xl lg:text-3xl font-black bg-gradient-to-r from-blue-600 via-blue-500 to-blue-700 bg-clip-text text-transparent tracking-tight leading-none">
-                    LightCare Foundation
+                    LightsCare Foundation
                   </span>
                   <div className="ml-2 p-1 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full">
                     <Heart className="h-3 w-3 md:h-4 md:w-4 text-white" />

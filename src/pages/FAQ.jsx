@@ -11,7 +11,7 @@ const FAQ = () => {
       icon: <HelpCircle className="h-6 w-6" />,
       questions: [
         {
-          question: 'What is LightCare International?',
+          question: 'What is LightsCare International?',
           answer: 'LightCare International is a global non-profit organization dedicated to sustainable development, community empowerment, and humanitarian aid. We work in over 50 countries to provide education, healthcare, clean water, and economic opportunities to underserved communities.'
         },
         {

@@ -187,14 +187,14 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
             <div className="mb-4 md:mb-0">
               <p className="text-blue-300 text-sm">
-                © {currentYear} LightCare Foundation. All rights reserved.
+                © {currentYear} LightsCare Foundation. All rights reserved.
               </p>
             </div>
             
             <div className="text-blue-300 text-sm">
               <p className="flex items-center justify-center md:justify-start">
                 <Heart className="h-3 w-3 mr-1 text-amber-400 fill-current" />
-                Made with compassion to illuminate lives worldwide
+                 Contact 0701766236 for website crafted by Chemweno 
               </p>
             </div>
           </div>

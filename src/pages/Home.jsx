@@ -35,19 +35,19 @@ const Home = () => {
       text: "LightsCare Foundation brought light to our community when we needed it most. Their dedication is truly inspiring.",
       author: "Joseph Kibet",
       role: "Community Leader",
-      image: "https://i.postimg.cc/xjvKDLnT/IMG-20260214-WA0007.jpg"
+      
     },
     {
       text: "The educational programs changed my children's future. Thank you for bringing hope to our family.",
       author: "Andrew Kiptoo",
       role: "Parent & Beneficiary",
-      image: "https://i.postimg.cc/R0pgtKq2/IMG-20260214-WA0008-(1)-(1).jpg"
+      
     },
     {
       text: "As a volunteer, I've witnessed firsthand the incredible impact LightsCare makes every single day.",
       author: "Ann Barsulai",
       role: "Volunteer",
-      image: "https://i.postimg.cc/63MsPyj6/trashed-1773689784-IMG-20260214-WA0012-(1)-(1)-(1).jpg"
+     
     }
   ];
 

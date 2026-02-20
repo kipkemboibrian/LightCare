@@ -64,7 +64,7 @@ const Team = () => {
       name: 'Frank Kiprop',
       role: 'Group Moderator',
       bio: 'Facilitating meaningful discussions and community engagement across all platforms',
-      image: 'https://i.postimg.cc/R0pgtKq2/IMG-20260214-WA0008-(1)-(1).jpg',
+      image: 'https://i.postimg.cc/7hmjcxZw/IMG-20260220-WA0015-(1)-(1).jpg',
       department: 'programs',
       location: 'Nairobi, Kenya',
       social: {
